@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T20:58:33.494Z",
+  "generatedAt": "2026-11-30T02:37:04.777Z",
   "planDate": "2026-11-30",
   "unmatchedProducts": [
     "[#236000] Custom Oversized T-Shirt",
@@ -7,8 +7,11 @@
     "[#236004] Bra Overlay Black Hoodie",
     "[#236005] Black Friday Gift",
     "[#236010] Black Friday Gift",
-    "Aria Scarf Hoodie W",
-    "Beige Full-Print Dress W"
+    "[#236011] Custom Oversized T-Shirt",
+    "[ds-ayro-594-413299406] DEPT. BLACK HOODIE",
+    "Water Repellent Windbreaker Statue Design W",
+    "Beige Full-Print Dress W",
+    "Aria Scarf Hoodie W"
   ],
   "predictionIdeas": [
     {
@@ -60,46 +63,6 @@
       "hours": 1.5
     },
     {
-      "productId": "gid://shopify/Product/7820482511085",
-      "title": "Botanical Pants (recycled fabric)",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated4226.jpg?v=1770331665",
-      "category": "Pantaloni lungi full print",
-      "size": "L",
-      "hours": 1.25
-    },
-    {
-      "productId": "gid://shopify/Product/7820555223277",
-      "title": "Tokyo DOER  Windbreaker",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_tokyo2.jpg?v=1769644461",
-      "category": "Windbreaker",
-      "size": "M",
-      "hours": 2.5
-    },
-    {
-      "productId": "gid://shopify/Product/7843696214253",
-      "title": "Beige  Windbreaker",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_beige.jpg?v=1769643852",
-      "category": "Windbreaker",
-      "size": "L",
-      "hours": 2.5
-    },
-    {
-      "productId": "gid://shopify/Product/7843686711533",
-      "title": "Statue DOER  Windbreaker",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_statue.jpg?v=1769644045",
-      "category": "Windbreaker",
-      "size": "L",
-      "hours": 2.5
-    },
-    {
-      "productId": "gid://shopify/Product/15588974428484",
-      "title": "MYSIMPLICATED® Brown Atelier Division Overshirt",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/brown-atelier-division-overshirt_editorial-acoperis.jpg?v=1794269768",
-      "category": "Camasa scurta",
-      "size": "L",
-      "hours": 1.4167
-    },
-    {
       "productId": "gid://shopify/Product/9435977810244",
       "title": "Oversized Cotton Black T-shirt Circus",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_circus_tshirt1_38a6adc7-48fb-40f3-8305-270dc107f047.jpg?v=1769687674",
@@ -130,10 +93,50 @@
       "category": "Tricou simplu",
       "size": "L",
       "hours": 0.6667
+    },
+    {
+      "productId": "gid://shopify/Product/8649111044420",
+      "title": "Black T-shirt Double Eye",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/black-t-shirt-double-eye-633014_433f8ad5-3a9e-48c5-9e65-f6e343155866.jpg?v=1770114609",
+      "category": "Tricou simplu",
+      "size": "L",
+      "hours": 0.6667
+    },
+    {
+      "productId": "gid://shopify/Product/15417916752196",
+      "title": "MG Black Straight Sweatpants",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dept-black-hoodie_editorial-strada_81452d0a-ce0c-4807-850d-8c40a937cf51.jpg?v=1794307058",
+      "category": "Pantalon drept",
+      "size": "L",
+      "hours": 2
+    },
+    {
+      "productId": "gid://shopify/Product/15499251745092",
+      "title": "Fracture Oversized Shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated125_3009d002-7de1-4eea-8b0d-60a5bb7538e0.jpg?v=1793885576",
+      "category": "Tricou simplu",
+      "size": "XL",
+      "hours": 0.6667
+    },
+    {
+      "productId": "gid://shopify/Product/7837843849453",
+      "title": "Pink DOER  Windbreaker",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_pink_w4.jpg?v=1769815580",
+      "category": "Windbreaker",
+      "size": "XS",
+      "hours": 2.5
+    },
+    {
+      "productId": "gid://shopify/Product/7837843849453",
+      "title": "Pink DOER  Windbreaker",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_pink_w4.jpg?v=1769815580",
+      "category": "Windbreaker",
+      "size": "S",
+      "hours": 2.5
     }
   ],
   "felicia": {
-    "hours": 8.67,
+    "hours": 9,
     "capacity": 7.2,
     "items": [
       {
@@ -163,37 +166,27 @@
         ]
       },
       {
-        "title": "03. Double Sleeve Patch XL",
-        "hours": 1,
+        "title": "03. T Alb XL + XS",
+        "hours": 1.33,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236006",
+        "orderName": "#236006, #236011",
         "orderLinks": [
           {
             "name": "#236006",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11367147667780",
             "cod": false
-          }
-        ]
-      },
-      {
-        "title": "04. P Drept negru femei MG L",
-        "hours": 2,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236009",
-        "orderLinks": [
+          },
           {
-            "name": "#236009",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
+            "name": "#236011",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11377389764932",
             "cod": false
           }
         ]
       },
       {
-        "title": "05. T Split Alb L",
+        "title": "04. T Split Alb L",
         "hours": 0.67,
         "tags": [
           "shopify"
@@ -208,7 +201,7 @@
         ]
       },
       {
-        "title": "06. C Gri Reversed L",
+        "title": "05. C Gri Reversed L",
         "hours": 1.5,
         "tags": [
           "shopify"
@@ -221,11 +214,26 @@
             "cod": false
           }
         ]
+      },
+      {
+        "title": "06. P Drept negru femei MG L",
+        "hours": 2,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236009",
+        "orderLinks": [
+          {
+            "name": "#236009",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
+            "cod": false
+          }
+        ]
       }
     ]
   },
   "flori": {
-    "hours": 10.5,
+    "hours": 10.83,
     "capacity": 7.2,
     "items": [
       {
@@ -289,7 +297,22 @@
         ]
       },
       {
-        "title": "04. Double Sleeve Negru MG Vitamin L",
+        "title": "04. Double Sleeve Patch XL",
+        "hours": 1,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236006",
+        "orderLinks": [
+          {
+            "name": "#236006",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11367147667780",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "05. Double Sleeve Negru MG Vitamin L",
         "hours": 1.5,
         "tags": [
           "shopify"
@@ -299,21 +322,6 @@
           {
             "name": "#236009",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "05. T Alb XL",
-        "hours": 0.67,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236006",
-        "orderLinks": [
-          {
-            "name": "#236006",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11367147667780",
             "cod": false
           }
         ]
@@ -436,17 +444,22 @@
       ]
     },
     {
-      "name": "T Alb XL",
-      "orderName": "#236006",
+      "name": "T Alb XL + XS",
+      "orderName": "#236006, #236011",
       "orderLinks": [
         {
           "name": "#236006",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11367147667780",
           "cod": false
+        },
+        {
+          "name": "#236011",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11377389764932",
+          "cod": false
         }
       ],
       "category": "Tricou simplu",
-      "hours": 0.6667,
+      "hours": 1.3334,
       "leftover": false,
       "tags": [
         "shopify"
@@ -538,17 +551,22 @@
       ]
     },
     {
-      "name": "H Aria M",
-      "orderName": "#236010",
+      "name": "H Aria M + L",
+      "orderName": "#236010, #236012",
       "orderLinks": [
         {
           "name": "#236010",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11376752427332",
           "cod": false
+        },
+        {
+          "name": "#236012",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11377601249604",
+          "cod": false
         }
       ],
       "category": "Hanorac bumbac",
-      "hours": 1,
+      "hours": 2,
       "leftover": false,
       "tags": [
         "shopify"
