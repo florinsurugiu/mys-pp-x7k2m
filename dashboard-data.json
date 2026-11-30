@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T02:37:04.777Z",
+  "generatedAt": "2026-11-30T12:25:05.937Z",
   "planDate": "2026-11-30",
   "unmatchedProducts": [
     "[#236000] Custom Oversized T-Shirt",
@@ -551,8 +551,8 @@
       ]
     },
     {
-      "name": "H Aria M + L",
-      "orderName": "#236010, #236012",
+      "name": "H Aria 2M + L",
+      "orderName": "#236010, #236012, #236014",
       "orderLinks": [
         {
           "name": "#236010",
@@ -563,10 +563,15 @@
           "name": "#236012",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11377601249604",
           "cod": false
+        },
+        {
+          "name": "#236014",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11379289915716",
+          "cod": false
         }
       ],
       "category": "Hanorac bumbac",
-      "hours": 2,
+      "hours": 3,
       "leftover": false,
       "tags": [
         "shopify"
