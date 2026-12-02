@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-01T20:52:51.147Z",
-  "planDate": "2026-12-01",
+  "generatedAt": "2026-12-02T16:43:08.107Z",
+  "planDate": "2026-12-02",
   "unmatchedProducts": [
     "[#236000] Custom Oversized T-Shirt",
-    "[#236002] Dystopia Yellow Oversized Sweater",
-    "[#236004] Bra Overlay Black Hoodie",
     "[#236005] Black Friday Gift",
     "[#236010] Black Friday Gift",
     "[#236011] Custom Oversized T-Shirt",
     "[ds-ayro-594-413299406] DEPT. BLACK HOODIE",
-    "[#236016] Complex Minds B/W Checkered Shirt",
     "[#236020] Atelier Grey Oversized T-Shirt",
     "[#236020] Complex Minds Brown Checkered Shirt",
+    "[#236024] Black Beanie",
+    "[#236024] MY Gloves",
+    "[#236026] DEPT. BLACK HOODIE",
     "Beige Full-Print Dress W",
     "Aria Scarf Hoodie W",
     "Water Repellent Windbreaker Statue Design W",
@@ -78,46 +78,6 @@
       "hours": 2.5
     },
     {
-      "productId": "gid://shopify/Product/15572095795524",
-      "title": "Fragmented Sleeves Shirt V3",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/fragmented-sleeves-shirt-v2_01_her-front.jpg?v=1795047706",
-      "category": "Camasa Unisex",
-      "size": "XL",
-      "hours": 1.5
-    },
-    {
-      "productId": "gid://shopify/Product/8978705908036",
-      "title": "Oversized Cotton Black T-shirt 777",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_777_95102fd3-8178-49f6-a14f-d1340899074f.jpg?v=1769826069",
-      "category": "Tricou simplu",
-      "size": "M",
-      "hours": 0.6667
-    },
-    {
-      "productId": "gid://shopify/Product/15573327249732",
-      "title": "Reality Grey Oversized T-Shirt",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20260728_104822_248299fc-a1a7-4b06-8cd9-dbf084d6a615.jpg?v=1786558170",
-      "category": "Tricou simplu",
-      "size": "XL",
-      "hours": 0.6667
-    },
-    {
-      "productId": "gid://shopify/Product/15455881298244",
-      "title": "Oversized Black Ribbon T-shirt",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/oversized-black-ribbon-t-shirt_01_her-front_0bc9d6ae-267f-4dfb-9062-f4a84ae7c577.jpg?v=1795357082",
-      "category": "Tricou fundite negre",
-      "size": "M",
-      "hours": 2
-    },
-    {
-      "productId": "gid://shopify/Product/15417916752196",
-      "title": "MG Black Straight Sweatpants",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dept-black-hoodie_editorial-strada_81452d0a-ce0c-4807-850d-8c40a937cf51.jpg?v=1794307058",
-      "category": "Pantalon drept",
-      "size": "XL",
-      "hours": 2
-    },
-    {
       "productId": "gid://shopify/Product/15572067942724",
       "title": "Spray Blue Stripes Oversized T-Shirt",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20260610_195216_6fcf4f99-fbab-499e-8e56-f9786b1f818d.jpg?v=1786558467",
@@ -140,10 +100,50 @@
       "category": "Bluza inimioara / obsidian",
       "size": "XXL",
       "hours": 1.5
+    },
+    {
+      "productId": "gid://shopify/Product/15414916514116",
+      "title": "Reversed Club Shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated315.jpg?v=1766411090",
+      "category": "Camasa Unisex",
+      "size": "S",
+      "hours": 1.5
+    },
+    {
+      "productId": "gid://shopify/Product/15455588712772",
+      "title": "Limited Series Pop Cola 330 Unisex Oversized T-shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated4202.jpg?v=1769819654",
+      "category": "Tricou simplu",
+      "size": "XS",
+      "hours": 0.6667
+    },
+    {
+      "productId": "gid://shopify/Product/15416222613828",
+      "title": "Miau Miau Oversized Ivory T-shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated475.jpg?v=1766528986",
+      "category": "Tricou simplu",
+      "size": "XXL",
+      "hours": 0.6667
+    },
+    {
+      "productId": "gid://shopify/Product/15412640219460",
+      "title": "DEPT. OFF-WHITE HOODIE",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dept-off-white-hoodie_editorial-bicicleta.jpg?v=1794269767",
+      "category": "Hanorac bumbac",
+      "size": "XL",
+      "hours": 1
+    },
+    {
+      "productId": "gid://shopify/Product/7820555223277",
+      "title": "Tokyo DOER  Windbreaker",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_tokyo2.jpg?v=1769644461",
+      "category": "Windbreaker",
+      "size": "XS",
+      "hours": 2.5
     }
   ],
   "felicia": {
-    "hours": 7.75,
+    "hours": 7.33,
     "capacity": 7.2,
     "items": [
       {
@@ -157,82 +157,23 @@
         "orderLinks": []
       },
       {
-        "title": "02. Pant albastru Faces M",
-        "hours": 1.25,
-        "tags": [
-          "wb"
-        ],
-        "orderName": "WB#3550542",
-        "orderLinks": [
-          {
-            "name": "WB#3550542",
-            "url": null,
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. C Blue S",
-        "hours": 1.5,
-        "tags": [
-          "wb"
-        ],
-        "orderName": "WB#3550548",
-        "orderLinks": [
-          {
-            "name": "WB#3550548",
-            "url": null,
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "04. C albastru Mysimplicated® Collar M",
-        "hours": 1.5,
-        "tags": [
-          "wb"
-        ],
-        "orderName": "WB#3551586",
-        "orderLinks": [
-          {
-            "name": "WB#3551586",
-            "url": null,
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "05. B Love M",
-        "hours": 1,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236015",
-        "orderLinks": [
-          {
-            "name": "#236015",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11382705389892",
-            "cod": true
-          }
-        ]
-      }
-    ]
-  },
-  "flori": {
-    "hours": 7.75,
-    "capacity": 7.2,
-    "items": [
-      {
-        "title": "05. T offwhite M ",
+        "title": "02. T negru S",
         "hours": 0.67,
         "tags": [
-          "leftover",
-          "asana",
+          "shopify",
           "buffer"
+        ],
+        "orderName": "#236025",
+        "orderLinks": [
+          {
+            "name": "#236025",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
+            "cod": false
+          }
         ]
       },
       {
-        "title": "01. C albastru Faces M",
+        "title": "03. C albastru Faces M",
         "hours": 1.42,
         "tags": [
           "wb"
@@ -247,33 +188,108 @@
         ]
       },
       {
-        "title": "02. H Patch L",
-        "hours": 3,
+        "title": "04. Pant albastru Faces M",
+        "hours": 1.25,
         "tags": [
-          "shopify"
+          "wb"
         ],
-        "orderName": "#236005",
+        "orderName": "WB#3550542",
         "orderLinks": [
           {
-            "name": "#236005",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11365170381124",
+            "name": "WB#3550542",
+            "url": null,
             "cod": false
           }
         ]
       },
       {
-        "title": "03. T offwhite M",
+        "title": "05. C albastru Mysimplicated® Collar M",
+        "hours": 1.5,
+        "tags": [
+          "wb"
+        ],
+        "orderName": "WB#3551586",
+        "orderLinks": [
+          {
+            "name": "WB#3551586",
+            "url": null,
+            "cod": false
+          }
+        ]
+      }
+    ]
+  },
+  "flori": {
+    "hours": 7.33,
+    "capacity": 7.2,
+    "items": [
+      {
+        "title": "05. T offwhite M ",
+        "hours": 0.67,
+        "tags": [
+          "leftover",
+          "asana",
+          "buffer"
+        ]
+      },
+      {
+        "title": "01. C Blue S",
+        "hours": 1.5,
+        "tags": [
+          "wb"
+        ],
+        "orderName": "WB#3550548",
+        "orderLinks": [
+          {
+            "name": "WB#3550548",
+            "url": null,
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "02. Bermude Leopard Denim XS",
+        "hours": 1.5,
+        "tags": [
+          "wb"
+        ],
+        "orderName": "WB#3554515",
+        "orderLinks": [
+          {
+            "name": "WB#3554515",
+            "url": null,
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. B Love M",
+        "hours": 1,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236015",
+        "orderLinks": [
+          {
+            "name": "#236015",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11382705389892",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "04. T negru L",
         "hours": 2.67,
         "tags": [
           "wb",
           "buffer",
           "predicted"
         ],
-        "orderName": "#236001, WB#3549386",
+        "orderName": "#236025, WB#3549386",
         "orderLinks": [
           {
-            "name": "#236001",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11358601904452",
+            "name": "#236025",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
             "cod": false
           },
           {
@@ -447,6 +463,23 @@
       ]
     },
     {
+      "name": "Bermude Leopard Denim XS",
+      "orderName": "WB#3554515",
+      "orderLinks": [
+        {
+          "name": "WB#3554515",
+          "url": null,
+          "cod": false
+        }
+      ],
+      "category": "Bermude",
+      "hours": 1.5,
+      "leftover": false,
+      "tags": [
+        "wb"
+      ]
+    },
+    {
       "name": "B Love M",
       "orderName": "#236015",
       "orderLinks": [
@@ -581,8 +614,8 @@
       ]
     },
     {
-      "name": "H Aria 2M + L",
-      "orderName": "#236010, #236012, #236014",
+      "name": "H Aria 2M + L + XL",
+      "orderName": "#236010, #236012, #236014, #236022",
       "orderLinks": [
         {
           "name": "#236010",
@@ -598,10 +631,15 @@
           "name": "#236014",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11379289915716",
           "cod": false
+        },
+        {
+          "name": "#236022",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11390305632580",
+          "cod": false
         }
       ],
       "category": "Hanorac bumbac",
-      "hours": 3,
+      "hours": 4,
       "leftover": false,
       "tags": [
         "shopify"
@@ -623,6 +661,23 @@
       "tags": [
         "shopify"
       ]
+    },
+    {
+      "name": "P Drept MG XXL",
+      "orderName": "#236026",
+      "orderLinks": [
+        {
+          "name": "#236026",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392144212292",
+          "cod": false
+        }
+      ],
+      "category": "Pantalon drept",
+      "hours": 2,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
     }
   ],
   "croitBuffer": [
@@ -637,8 +692,8 @@
       ]
     },
     {
-      "gid": "1219493418366413",
-      "name": "T negru S",
+      "gid": "1219438126727755",
+      "name": "T offwhite M",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
@@ -679,16 +734,6 @@
     {
       "gid": "1219541318459146",
       "name": "T porto S",
-      "orderName": null,
-      "category": "Tricou simplu",
-      "tags": [
-        "predicted",
-        "asana"
-      ]
-    },
-    {
-      "gid": "1219066658821320",
-      "name": "T negru L",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
