@@ -1,21 +1,10 @@
 {
-  "generatedAt": "2026-12-05T16:35:27.981Z",
+  "generatedAt": "2026-12-05T22:49:59.774Z",
   "lookbackDays": 30,
   "currency": "RON",
   "adAccountCurrency": "EUR",
   "fxRate": 5.3496,
   "days": [
-    {
-      "date": "2026-11-05",
-      "revenue": 3013.9,
-      "cogs": 1409.47,
-      "shipping": 0,
-      "adSpend": 640.61,
-      "grossProfit": 1604.43,
-      "netProfit": 963.82,
-      "roas": 4.7,
-      "unknownCostUnits": 3
-    },
     {
       "date": "2026-11-06",
       "revenue": 2357.92,
@@ -329,30 +318,41 @@
       "revenue": 2421.3,
       "cogs": 866.42,
       "shipping": 0,
-      "adSpend": 406.73,
+      "adSpend": 406.89,
       "grossProfit": 1554.88,
-      "netProfit": 1148.15,
+      "netProfit": 1147.99,
       "roas": 5.95,
       "unknownCostUnits": 2
     },
     {
       "date": "2026-12-05",
-      "revenue": 1849.85,
-      "cogs": 470.4,
+      "revenue": 2541.95,
+      "cogs": 638.54,
       "shipping": 0,
-      "adSpend": 219.07,
-      "grossProfit": 1379.45,
-      "netProfit": 1160.38,
-      "roas": 8.44,
-      "unknownCostUnits": 2
+      "adSpend": 339.38,
+      "grossProfit": 1903.41,
+      "netProfit": 1564.03,
+      "roas": 7.49,
+      "unknownCostUnits": 3
+    },
+    {
+      "date": "2026-12-06",
+      "revenue": 0,
+      "cogs": 0,
+      "shipping": 0,
+      "adSpend": 11.98,
+      "grossProfit": 0,
+      "netProfit": -11.98,
+      "roas": 0,
+      "unknownCostUnits": 0
     }
   ],
   "campaigns": [
     {
       "name": "RO 26  march",
-      "spend": 13141.67,
-      "purchases": 82,
-      "metaRoas": 2.70563
+      "spend": 12755.69,
+      "purchases": 76,
+      "metaRoas": 2.60223
     }
   ],
   "months": {
@@ -367,14 +367,14 @@
       "lastDay": "2026-11-30"
     },
     "2026-12": {
-      "revenue": 12140.84,
-      "cogs": 4069.16,
+      "revenue": 12832.94,
+      "cogs": 4237.3,
       "shipping": 416.5,
-      "adSpend": 1822.02,
-      "orders": 22,
-      "unknownCostUnits": 7,
+      "adSpend": 1954.48,
+      "orders": 23,
+      "unknownCostUnits": 8,
       "firstDay": "2026-12-01",
-      "lastDay": "2026-12-05"
+      "lastDay": "2026-12-06"
     }
   }
 }
