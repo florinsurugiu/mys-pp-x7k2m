@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T09:14:58.424Z",
+  "generatedAt": "2026-12-05T18:09:41.395Z",
   "planDate": "2026-12-07",
   "unmatchedProducts": [
     "[#236010] Black Friday Gift",
@@ -13,6 +13,9 @@
     "[#236032] Blue  Windbreaker",
     "[#236033] MY Gloves",
     "[#236037] Après Ski Instructor Hoodie",
+    "[#236040] Black Hoodie Angel",
+    "[#236041] Complex Minds Brown Checkered Shirt",
+    "Aria Scarf Hoodie W",
     "Oversized White T-Shirt With Need Money For Porsche Design"
   ],
   "predictionIdeas": [
@@ -138,7 +141,7 @@
     }
   ],
   "felicia": {
-    "hours": 7.33,
+    "hours": 9.33,
     "capacity": 7.2,
     "items": [
       {
@@ -152,23 +155,7 @@
         "orderLinks": []
       },
       {
-        "title": "02. H layers M (carouri rosii)",
-        "hours": 1,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236027",
-        "orderLinks": [
-          {
-            "name": "#236027",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11393946222916",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. T Alb XS + L",
+        "title": "02. T Alb XS + L",
         "hours": 1.33,
         "tags": [
           "shopify"
@@ -188,7 +175,7 @@
         ]
       },
       {
-        "title": "04. W Statue L",
+        "title": "03. W Statue L",
         "hours": 2.5,
         "tags": [
           "shopify"
@@ -201,11 +188,31 @@
             "cod": false
           }
         ]
+      },
+      {
+        "title": "04. Double Sleeve Negru MG Vitamin L + S",
+        "hours": 3,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236009, #236039",
+        "orderLinks": [
+          {
+            "name": "#236009",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
+            "cod": false
+          },
+          {
+            "name": "#236039",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
+            "cod": false
+          }
+        ]
       }
     ]
   },
   "flori": {
-    "hours": 7.5,
+    "hours": 11,
     "capacity": 7.2,
     "items": [
       {
@@ -218,7 +225,23 @@
         ]
       },
       {
-        "title": "01. T negru S",
+        "title": "01. H layers M (carouri rosii)",
+        "hours": 1,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236027",
+        "orderLinks": [
+          {
+            "name": "#236027",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11393946222916",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "02. T negru S",
         "hours": 1.33,
         "tags": [
           "shopify",
@@ -234,7 +257,7 @@
         ]
       },
       {
-        "title": "02. P Drept MG XXL + M",
+        "title": "03. P Drept MG XXL + M",
         "hours": 4,
         "tags": [
           "shopify"
@@ -254,16 +277,21 @@
         ]
       },
       {
-        "title": "03. Double Sleeve Negru MG Vitamin L",
-        "hours": 1.5,
+        "title": "04. P Drept negru femei MG L + S",
+        "hours": 4,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236009",
+        "orderName": "#236009, #236039",
         "orderLinks": [
           {
             "name": "#236009",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
+            "cod": false
+          },
+          {
+            "name": "#236039",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
             "cod": false
           }
         ]
@@ -408,34 +436,44 @@
       ]
     },
     {
-      "name": "Double Sleeve Negru MG Vitamin L",
-      "orderName": "#236009",
+      "name": "Double Sleeve Negru MG Vitamin L + S",
+      "orderName": "#236009, #236039",
       "orderLinks": [
         {
           "name": "#236009",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
           "cod": false
+        },
+        {
+          "name": "#236039",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
+          "cod": false
         }
       ],
       "category": "Double sleeve",
-      "hours": 1.5,
+      "hours": 3,
       "leftover": false,
       "tags": [
         "shopify"
       ]
     },
     {
-      "name": "P Drept negru femei MG L",
-      "orderName": "#236009",
+      "name": "P Drept negru femei MG L + S",
+      "orderName": "#236009, #236039",
       "orderLinks": [
         {
           "name": "#236009",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
           "cod": false
+        },
+        {
+          "name": "#236039",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
+          "cod": false
         }
       ],
       "category": "Pantalon drept",
-      "hours": 2,
+      "hours": 4,
       "leftover": false,
       "tags": [
         "shopify"
@@ -524,6 +562,23 @@
       ],
       "category": "Hanorac bumbac",
       "hours": 1,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "T XL",
+      "orderName": "#236039",
+      "orderLinks": [
+        {
+          "name": "#236039",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
+          "cod": false
+        }
+      ],
+      "category": "Tricou simplu",
+      "hours": 0.6667,
       "leftover": false,
       "tags": [
         "shopify"
