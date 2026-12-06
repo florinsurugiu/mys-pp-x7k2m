@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T07:45:42.060Z",
+  "generatedAt": "2026-12-06T16:38:07.944Z",
   "planDate": "2026-12-07",
   "unmatchedProducts": [
     "[#236010] Black Friday Gift",
@@ -141,18 +141,28 @@
     }
   ],
   "felicia": {
-    "hours": 11,
+    "hours": 9.83,
     "capacity": 7.2,
     "items": [
       {
-        "title": "01. W animal print S",
-        "hours": 2.5,
+        "title": "01. P Drept print 2S",
+        "hours": 4,
         "tags": [
-          "wb",
-          "buffer"
+          "shopify"
         ],
-        "orderName": null,
-        "orderLinks": []
+        "orderName": "#236043, ds-ayro-594-414260832",
+        "orderLinks": [
+          {
+            "name": "#236043",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427195486532",
+            "cod": true
+          },
+          {
+            "name": "ds-ayro-594-414260832",
+            "url": null,
+            "cod": false
+          }
+        ]
       },
       {
         "title": "02. Double Sleeve Negru MG Vitamin L + S + M",
@@ -180,73 +190,6 @@
         ]
       },
       {
-        "title": "03. P Drept negru femei MG L + S",
-        "hours": 4,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236009, #236039",
-        "orderLinks": [
-          {
-            "name": "#236009",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
-            "cod": false
-          },
-          {
-            "name": "#236039",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
-            "cod": false
-          }
-        ]
-      }
-    ]
-  },
-  "flori": {
-    "hours": 12.83,
-    "capacity": 7.2,
-    "items": [
-      {
-        "title": "05. T offwhite M ",
-        "hours": 0.67,
-        "tags": [
-          "leftover",
-          "asana",
-          "buffer"
-        ]
-      },
-      {
-        "title": "01. H layers M (carouri rosii)",
-        "hours": 1,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236027",
-        "orderLinks": [
-          {
-            "name": "#236027",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11393946222916",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "02. T negru S",
-        "hours": 1.33,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236025",
-        "orderLinks": [
-          {
-            "name": "#236025",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
-            "cod": false
-          }
-        ]
-      },
-      {
         "title": "03. T Alb XS + L",
         "hours": 1.33,
         "tags": [
@@ -263,6 +206,63 @@
             "name": "#236038",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11414947692868",
             "cod": true
+          }
+        ]
+      }
+    ]
+  },
+  "flori": {
+    "hours": 11.5,
+    "capacity": 7.2,
+    "items": [
+      {
+        "title": "05. T offwhite M ",
+        "hours": 0.67,
+        "tags": [
+          "leftover",
+          "asana",
+          "buffer"
+        ]
+      },
+      {
+        "title": "01. W animal print S",
+        "hours": 2.5,
+        "tags": [
+          "wb",
+          "buffer"
+        ],
+        "orderName": null,
+        "orderLinks": []
+      },
+      {
+        "title": "02. H layers M (carouri rosii)",
+        "hours": 1,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236027",
+        "orderLinks": [
+          {
+            "name": "#236027",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11393946222916",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. T negru S",
+        "hours": 1.33,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236025",
+        "orderLinks": [
+          {
+            "name": "#236025",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
+            "cod": false
           }
         ]
       },
@@ -288,21 +288,6 @@
             "name": "#236042",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11425434894660",
             "cod": true
-          }
-        ]
-      },
-      {
-        "title": "05. W Statue L",
-        "hours": 2.5,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "ds-ayro-594-413954499",
-        "orderLinks": [
-          {
-            "name": "ds-ayro-594-413954499",
-            "url": null,
-            "cod": false
           }
         ]
       }
@@ -461,6 +446,28 @@
       ]
     },
     {
+      "name": "P Drept print 2S",
+      "orderName": "#236043, ds-ayro-594-414260832",
+      "orderLinks": [
+        {
+          "name": "#236043",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427195486532",
+          "cod": true
+        },
+        {
+          "name": "ds-ayro-594-414260832",
+          "url": null,
+          "cod": false
+        }
+      ],
+      "category": "Pantalon drept",
+      "hours": 4,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
       "name": "W Statue L",
       "orderName": "ds-ayro-594-413954499",
       "orderLinks": [
@@ -472,6 +479,23 @@
       ],
       "category": "Windbreaker",
       "hours": 2.5,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "H Layers V2 S",
+      "orderName": "ds-ayro-594-414260832",
+      "orderLinks": [
+        {
+          "name": "ds-ayro-594-414260832",
+          "url": null,
+          "cod": false
+        }
+      ],
+      "category": "Hanorac bumbac",
+      "hours": 1,
       "leftover": false,
       "tags": [
         "shopify"
