@@ -1,9 +1,8 @@
 {
-  "generatedAt": "2026-12-07T04:09:36.498Z",
+  "generatedAt": "2026-12-07T15:37:44.789Z",
   "planDate": "2026-12-07",
   "unmatchedProducts": [
     "[#236010] Black Friday Gift",
-    "[#236011] Custom Oversized T-Shirt",
     "[#236026] DEPT. BLACK HOODIE",
     "[#236030] Black Hoodie Angel",
     "[#236032] Black Beanie",
@@ -15,8 +14,6 @@
     "[#236037] Après Ski Instructor Hoodie",
     "[#236040] Black Hoodie Angel",
     "[#236041] Complex Minds Brown Checkered Shirt",
-    "[#236046] Dystopia Yellow Oversized Sweater",
-    "[#236048] Dystopia Black Oversized Sweater",
     "Aria Scarf Hoodie W",
     "Oversized White T-Shirt With Need Money For Porsche Design",
     "Oversized White T-Shirt - Out Of Office W"
@@ -119,14 +116,6 @@
       "hours": 1.5
     },
     {
-      "productId": "gid://shopify/Product/15614810030404",
-      "title": "Dream State Oversized Off-White Tee",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dream-state-oversized-off-white-tee-men_01_him-back.jpg?v=1794743911",
-      "category": "Tricou simplu",
-      "size": "XS",
-      "hours": 0.6667
-    },
-    {
       "productId": "gid://shopify/Product/7837843849453",
       "title": "Pink DOER  Windbreaker",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_pink_w4.jpg?v=1769815580",
@@ -141,61 +130,64 @@
       "category": "Hanorac bumbac",
       "size": "L",
       "hours": 1
+    },
+    {
+      "productId": "gid://shopify/Product/14940919628100",
+      "title": "Midnight Essential Tee",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20261015_113657_b8fd00fb-ca69-4aae-9ef7-bc00df610d60.jpg?v=1792081408",
+      "category": "Tricou simplu",
+      "size": "L",
+      "hours": 0.6667
     }
   ],
   "felicia": {
-    "hours": 11,
+    "hours": 9.17,
     "capacity": 7.2,
     "items": [
       {
-        "title": "01. H layers M (carouri rosii)",
-        "hours": 1,
+        "title": "01. T negru S",
+        "hours": 0.67,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236027",
+        "orderName": "#236025",
         "orderLinks": [
           {
-            "name": "#236027",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11393946222916",
+            "name": "#236025",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
             "cod": false
           }
         ]
       },
       {
-        "title": "02. P Drept print 2S",
+        "title": "02. P Drept MG XXL + M",
         "hours": 4,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236043, ds-ayro-594-414260832",
+        "orderName": "#236026, #236042",
         "orderLinks": [
           {
-            "name": "#236043",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427195486532",
-            "cod": true
+            "name": "#236026",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392144212292",
+            "cod": false
           },
           {
-            "name": "ds-ayro-594-414260832",
-            "url": null,
-            "cod": false
+            "name": "#236042",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11425434894660",
+            "cod": true
           }
         ]
       },
       {
-        "title": "03. Double Sleeve Negru MG Vitamin L + 2S + M",
-        "hours": 6,
+        "title": "03. Double Sleeve Negru MG Vitamin 2S + M",
+        "hours": 4.5,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236009, #236039, #236042, #236049",
+        "orderName": "#236039, #236042, #236049",
         "orderLinks": [
-          {
-            "name": "#236009",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
-            "cod": false
-          },
           {
             "name": "#236039",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
@@ -216,7 +208,7 @@
     ]
   },
   "flori": {
-    "hours": 11.17,
+    "hours": 8.83,
     "capacity": 7.2,
     "items": [
       {
@@ -239,39 +231,45 @@
         "orderLinks": []
       },
       {
-        "title": "02. T negru S",
-        "hours": 2,
+        "title": "02. H layers M (carouri rosii)",
+        "hours": 1,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236025, #236048",
+        "orderName": "#236027",
+        "orderLinks": [
+          {
+            "name": "#236027",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11393946222916",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. T negru L",
+        "hours": 0.67,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236025",
         "orderLinks": [
           {
             "name": "#236025",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
             "cod": false
-          },
-          {
-            "name": "#236048",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11428335354180",
-            "cod": true
           }
         ]
       },
       {
-        "title": "03. P Drept negru femei MG L + 2S",
-        "hours": 6,
+        "title": "04. P Drept negru femei MG 2S",
+        "hours": 4,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236009, #236039, #236049",
+        "orderName": "#236039, #236049",
         "orderLinks": [
-          {
-            "name": "#236009",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
-            "cod": false
-          },
           {
             "name": "#236039",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
@@ -363,14 +361,31 @@
       ]
     },
     {
-      "name": "Double Sleeve Negru MG Vitamin L + 2S + M",
-      "orderName": "#236009, #236039, #236042, #236049",
+      "name": "P Drept MG XXL + M",
+      "orderName": "#236026, #236042",
       "orderLinks": [
         {
-          "name": "#236009",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
+          "name": "#236026",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392144212292",
           "cod": false
         },
+        {
+          "name": "#236042",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11425434894660",
+          "cod": true
+        }
+      ],
+      "category": "Pantalon drept",
+      "hours": 4,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "Double Sleeve Negru MG Vitamin 2S + M",
+      "orderName": "#236039, #236042, #236049",
+      "orderLinks": [
         {
           "name": "#236039",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
@@ -388,21 +403,16 @@
         }
       ],
       "category": "Double sleeve",
-      "hours": 6,
+      "hours": 4.5,
       "leftover": false,
       "tags": [
         "shopify"
       ]
     },
     {
-      "name": "P Drept negru femei MG L + 2S",
-      "orderName": "#236009, #236039, #236049",
+      "name": "P Drept negru femei MG 2S",
+      "orderName": "#236039, #236049",
       "orderLinks": [
-        {
-          "name": "#236009",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11374576632132",
-          "cod": false
-        },
         {
           "name": "#236039",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
@@ -415,134 +425,7 @@
         }
       ],
       "category": "Pantalon drept",
-      "hours": 6,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "T Alb XS + L",
-      "orderName": "#236011, #236038",
-      "orderLinks": [
-        {
-          "name": "#236011",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11377389764932",
-          "cod": false
-        },
-        {
-          "name": "#236038",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11414947692868",
-          "cod": true
-        }
-      ],
-      "category": "Tricou simplu",
-      "hours": 1.3334,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "P Drept MG XXL + 2M",
-      "orderName": "#236026, #236038, #236042",
-      "orderLinks": [
-        {
-          "name": "#236026",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392144212292",
-          "cod": false
-        },
-        {
-          "name": "#236038",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11414947692868",
-          "cod": true
-        },
-        {
-          "name": "#236042",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11425434894660",
-          "cod": true
-        }
-      ],
-      "category": "Pantalon drept",
-      "hours": 6,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "P Drept print 2S",
-      "orderName": "#236043, ds-ayro-594-414260832",
-      "orderLinks": [
-        {
-          "name": "#236043",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427195486532",
-          "cod": true
-        },
-        {
-          "name": "ds-ayro-594-414260832",
-          "url": null,
-          "cod": false
-        }
-      ],
-      "category": "Pantalon drept",
       "hours": 4,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "W Statue L",
-      "orderName": "ds-ayro-594-413954499",
-      "orderLinks": [
-        {
-          "name": "ds-ayro-594-413954499",
-          "url": null,
-          "cod": false
-        }
-      ],
-      "category": "Windbreaker",
-      "hours": 2.5,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "H Layers V2 S + M",
-      "orderName": "ds-ayro-594-414260832, #236045",
-      "orderLinks": [
-        {
-          "name": "ds-ayro-594-414260832",
-          "url": null,
-          "cod": false
-        },
-        {
-          "name": "#236045",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427858612548",
-          "cod": false
-        }
-      ],
-      "category": "Hanorac bumbac",
-      "hours": 2,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "H offwhite S",
-      "orderName": "ds-ayro-594-414325960",
-      "orderLinks": [
-        {
-          "name": "ds-ayro-594-414325960",
-          "url": null,
-          "cod": false
-        }
-      ],
-      "category": "Hanorac bumbac",
-      "hours": 1,
       "leftover": false,
       "tags": [
         "shopify"
@@ -580,23 +463,6 @@
       ],
       "category": "Hanorac bumbac",
       "hours": 5,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "Double Sleeve Patch L",
-      "orderName": "#236018",
-      "orderLinks": [
-        {
-          "name": "#236018",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11387181891908",
-          "cod": false
-        }
-      ],
-      "category": "Hanorac bumbac",
-      "hours": 1,
       "leftover": false,
       "tags": [
         "shopify"
@@ -643,6 +509,40 @@
         {
           "name": "#236039",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
+          "cod": false
+        }
+      ],
+      "category": "Tricou simplu",
+      "hours": 0.6667,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "H Layers V2 M",
+      "orderName": "#236045",
+      "orderLinks": [
+        {
+          "name": "#236045",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427858612548",
+          "cod": false
+        }
+      ],
+      "category": "Hanorac bumbac",
+      "hours": 1,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "T Offwhite L",
+      "orderName": "#236051",
+      "orderLinks": [
+        {
+          "name": "#236051",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11430577537348",
           "cod": false
         }
       ],
@@ -708,6 +608,16 @@
     {
       "gid": "1218481540198823",
       "name": "T alb XXL",
+      "orderName": null,
+      "category": "Tricou simplu",
+      "tags": [
+        "predicted",
+        "asana"
+      ]
+    },
+    {
+      "gid": "1219925941522467",
+      "name": "T negru XXL",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
