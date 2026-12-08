@@ -1,8 +1,7 @@
 {
-  "generatedAt": "2026-12-08T04:39:33.634Z",
+  "generatedAt": "2026-12-08T16:00:33.636Z",
   "planDate": "2026-12-08",
   "unmatchedProducts": [
-    "[#236010] Black Friday Gift",
     "[#236026] DEPT. BLACK HOODIE",
     "[#236030] Black Hoodie Angel",
     "[#236032] Black Beanie",
@@ -10,10 +9,9 @@
     "[#236032] Dust Cotton Pants",
     "[#236032] Rise Windbreaker",
     "[#236032] Blue  Windbreaker",
-    "[#236033] MY Gloves",
-    "[#236037] Après Ski Instructor Hoodie",
-    "[#236040] Black Hoodie Angel",
     "[#236041] Complex Minds Brown Checkered Shirt",
+    "[#236054] Après Ski Instructor Hoodie",
+    "[ds-ayro-594-414612226] Dystopia Yellow Oversized Sweater",
     "Aria Scarf Hoodie W",
     "Oversized White T-Shirt With Need Money For Porsche Design",
     "Oversized White T-Shirt - Out Of Office W"
@@ -23,6 +21,14 @@
       "productId": "gid://shopify/Product/15412640219460",
       "title": "DEPT. OFF-WHITE HOODIE",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dept-off-white-hoodie_editorial-bicicleta.jpg?v=1794269767",
+      "category": "Hanorac bumbac",
+      "size": "S",
+      "hours": 1
+    },
+    {
+      "productId": "gid://shopify/Product/14947608396100",
+      "title": "3-in-1 Layered Hoodie",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/3-in-1-layered-hoodie-1_01_her-front-w.jpg?v=1795257332",
       "category": "Hanorac bumbac",
       "size": "S",
       "hours": 1
@@ -130,32 +136,24 @@
       "category": "Hanorac bumbac",
       "size": "L",
       "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/14940919628100",
-      "title": "Midnight Essential Tee",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20261015_113657_b8fd00fb-ca69-4aae-9ef7-bc00df610d60.jpg?v=1792081408",
-      "category": "Tricou simplu",
-      "size": "L",
-      "hours": 0.6667
     }
   ],
   "felicia": {
-    "hours": 9.5,
+    "hours": 9.17,
     "capacity": 7.2,
     "items": [
       {
-        "title": "01. H layers M (carouri rosii)",
-        "hours": 1,
+        "title": "01. T negru S",
+        "hours": 0.67,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236027",
+        "orderName": "#236025",
         "orderLinks": [
           {
-            "name": "#236027",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11393946222916",
+            "name": "#236025",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
             "cod": false
           }
         ]
@@ -208,7 +206,7 @@
     ]
   },
   "flori": {
-    "hours": 9.17,
+    "hours": 8.83,
     "capacity": 7.2,
     "items": [
       {
@@ -231,28 +229,39 @@
         "orderLinks": []
       },
       {
-        "title": "02. T negru S",
-        "hours": 2,
+        "title": "02. H layers M (carouri rosii)",
+        "hours": 1,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236025, #236053",
+        "orderName": "#236045",
+        "orderLinks": [
+          {
+            "name": "#236045",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427858612548",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. T negru L",
+        "hours": 0.67,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236025",
         "orderLinks": [
           {
             "name": "#236025",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
             "cod": false
-          },
-          {
-            "name": "#236053",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11432031781188",
-            "cod": true
           }
         ]
       },
       {
-        "title": "03. P Drept negru femei MG 2S",
+        "title": "04. P Drept negru femei MG 2S",
         "hours": 4,
         "tags": [
           "shopify"
@@ -421,19 +430,9 @@
       ]
     },
     {
-      "name": "H Aria 3M + L + XL",
-      "orderName": "#236010, #236012, #236014, #236022, #236031",
+      "name": "H Aria 2M + XL",
+      "orderName": "#236014, #236022, #236031",
       "orderLinks": [
-        {
-          "name": "#236010",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11376752427332",
-          "cod": false
-        },
-        {
-          "name": "#236012",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11377601249604",
-          "cod": false
-        },
         {
           "name": "#236014",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11379289915716",
@@ -451,7 +450,7 @@
         }
       ],
       "category": "Hanorac bumbac",
-      "hours": 5,
+      "hours": 3,
       "leftover": false,
       "tags": [
         "shopify"
@@ -503,23 +502,6 @@
       ],
       "category": "Tricou simplu",
       "hours": 0.6667,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "H Layers V2 M",
-      "orderName": "#236045",
-      "orderLinks": [
-        {
-          "name": "#236045",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427858612548",
-          "cod": false
-        }
-      ],
-      "category": "Hanorac bumbac",
-      "hours": 1,
       "leftover": false,
       "tags": [
         "shopify"
@@ -597,6 +579,16 @@
     {
       "gid": "1218481540198823",
       "name": "T alb XXL",
+      "orderName": null,
+      "category": "Tricou simplu",
+      "tags": [
+        "predicted",
+        "asana"
+      ]
+    },
+    {
+      "gid": "1219925941522467",
+      "name": "T negru XXL",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
