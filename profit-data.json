@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T01:55:10.171Z",
+  "generatedAt": "2026-12-08T12:55:00.909Z",
   "lookbackDays": 30,
   "currency": "RON",
   "adAccountCurrency": "EUR",
@@ -183,13 +183,13 @@
     },
     {
       "date": "2026-11-24",
-      "revenue": 1757.6,
-      "cogs": 892.95,
+      "revenue": 1419.6,
+      "cogs": 710.98,
       "shipping": 83.3,
       "adSpend": 395.19,
-      "grossProfit": 781.35,
-      "netProfit": 386.16,
-      "roas": 4.45,
+      "grossProfit": 625.32,
+      "netProfit": 230.13,
+      "roas": 3.59,
       "unknownCostUnits": 1
     },
     {
@@ -293,14 +293,14 @@
     },
     {
       "date": "2026-12-04",
-      "revenue": 2421.3,
+      "revenue": 1963.3,
       "cogs": 866.42,
       "shipping": 0,
       "adSpend": 406.85,
-      "grossProfit": 1554.88,
-      "netProfit": 1148.03,
-      "roas": 5.95,
-      "unknownCostUnits": 2
+      "grossProfit": 1096.88,
+      "netProfit": 690.03,
+      "roas": 4.83,
+      "unknownCostUnits": 1
     },
     {
       "date": "2026-12-05",
@@ -329,39 +329,39 @@
       "revenue": 1805.3,
       "cogs": 806.77,
       "shipping": 0,
-      "adSpend": 440.71,
+      "adSpend": 441.73,
       "grossProfit": 998.53,
-      "netProfit": 557.82,
-      "roas": 4.1,
+      "netProfit": 556.8,
+      "roas": 4.09,
       "unknownCostUnits": 1
     },
     {
       "date": "2026-12-08",
-      "revenue": 0,
+      "revenue": 458,
       "cogs": 0,
       "shipping": 0,
-      "adSpend": 21.66,
-      "grossProfit": 0,
-      "netProfit": -21.66,
-      "roas": 0,
-      "unknownCostUnits": 0
+      "adSpend": 168.07,
+      "grossProfit": 458,
+      "netProfit": 289.93,
+      "roas": 2.73,
+      "unknownCostUnits": 1
     }
   ],
   "campaigns": [
     {
       "name": "RO 26  march",
-      "spend": 12876.62,
-      "purchases": 80,
-      "metaRoas": 2.711384
+      "spend": 13024.04,
+      "purchases": 81,
+      "metaRoas": 2.715119
     }
   ],
   "months": {
     "2026-11": {
-      "revenue": 52304.11,
-      "cogs": 23936.22,
+      "revenue": 51966.11,
+      "cogs": 23754.25,
       "shipping": 1832.6,
       "adSpend": 14683.55,
-      "orders": 111,
+      "orders": 110,
       "unknownCostUnits": 40,
       "firstDay": "2026-11-01",
       "lastDay": "2026-11-30"
@@ -370,7 +370,7 @@
       "revenue": 17829.69,
       "cogs": 6393.97,
       "shipping": 416.5,
-      "adSpend": 2920.72,
+      "adSpend": 3068.14,
       "orders": 34,
       "unknownCostUnits": 9,
       "firstDay": "2026-12-01",
