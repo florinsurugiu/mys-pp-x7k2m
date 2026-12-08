@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-07T15:37:44.789Z",
-  "planDate": "2026-12-07",
+  "generatedAt": "2026-12-08T04:39:33.634Z",
+  "planDate": "2026-12-08",
   "unmatchedProducts": [
     "[#236010] Black Friday Gift",
     "[#236026] DEPT. BLACK HOODIE",
@@ -141,21 +141,21 @@
     }
   ],
   "felicia": {
-    "hours": 9.17,
+    "hours": 9.5,
     "capacity": 7.2,
     "items": [
       {
-        "title": "01. T negru S",
-        "hours": 0.67,
+        "title": "01. H layers M (carouri rosii)",
+        "hours": 1,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236025",
+        "orderName": "#236027",
         "orderLinks": [
           {
-            "name": "#236025",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
+            "name": "#236027",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11393946222916",
             "cod": false
           }
         ]
@@ -208,7 +208,7 @@
     ]
   },
   "flori": {
-    "hours": 8.83,
+    "hours": 9.17,
     "capacity": 7.2,
     "items": [
       {
@@ -231,39 +231,28 @@
         "orderLinks": []
       },
       {
-        "title": "02. H layers M (carouri rosii)",
-        "hours": 1,
+        "title": "02. T negru S",
+        "hours": 2,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236027",
-        "orderLinks": [
-          {
-            "name": "#236027",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11393946222916",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. T negru L",
-        "hours": 0.67,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236025",
+        "orderName": "#236025, #236053",
         "orderLinks": [
           {
             "name": "#236025",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11392125108548",
             "cod": false
+          },
+          {
+            "name": "#236053",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11432031781188",
+            "cod": true
           }
         ]
       },
       {
-        "title": "04. P Drept negru femei MG 2S",
+        "title": "03. P Drept negru femei MG 2S",
         "hours": 4,
         "tags": [
           "shopify"
@@ -608,16 +597,6 @@
     {
       "gid": "1218481540198823",
       "name": "T alb XXL",
-      "orderName": null,
-      "category": "Tricou simplu",
-      "tags": [
-        "predicted",
-        "asana"
-      ]
-    },
-    {
-      "gid": "1219925941522467",
-      "name": "T negru XXL",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
