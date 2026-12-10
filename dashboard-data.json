@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:42:04.083Z",
+  "generatedAt": "2026-12-10T20:19:51.810Z",
   "planDate": "2026-12-10",
   "unmatchedProducts": [
     "[#236032] Black Beanie",
@@ -8,9 +8,10 @@
     "[#236032] Rise Windbreaker",
     "[#236032] Blue  Windbreaker",
     "[#236041] Complex Minds Brown Checkered Shirt",
-    "[#236054] Après Ski Instructor Hoodie",
-    "Oversized Yellow Cotton Dystopia Sweater W",
-    "Oversized Black T-Shirt With Good Karma Design W"
+    "[#236064] Interchangable Patches Off-White Hoodie",
+    "[#236066] Lost Grey Oversized T-Shirt",
+    "[#236067] Tricou Oversized Personalizat",
+    "Aria Scarf Hoodie W"
   ],
   "predictionIdeas": [
     {
@@ -22,27 +23,11 @@
       "hours": 2.5
     },
     {
-      "productId": "gid://shopify/Product/15417916752196",
-      "title": "MG Black Straight Sweatpants",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dept-black-hoodie_editorial-strada_81452d0a-ce0c-4807-850d-8c40a937cf51.jpg?v=1794307058",
-      "category": "Pantalon drept",
-      "size": "M",
-      "hours": 2
-    },
-    {
       "productId": "gid://shopify/Product/15415428284740",
       "title": "Vitamin Aqua ZN Pink Double Sleeve",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated324.jpg?v=1766438768",
       "category": "Double sleeve",
       "size": "S",
-      "hours": 1.5
-    },
-    {
-      "productId": "gid://shopify/Product/15616900333892",
-      "title": "Blue Stripes Oversized Shirt",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20260720_102604_1d3bcb28-8db3-428e-9aa0-82003a7c5247.jpg?v=1786555666",
-      "category": "Camasa Unisex",
-      "size": "L",
       "hours": 1.5
     },
     {
@@ -54,12 +39,28 @@
       "hours": 1
     },
     {
+      "productId": "gid://shopify/Product/15572095795524",
+      "title": "Fragmented Sleeves Shirt V3",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/fragmented-sleeves-shirt-v2_01_her-front.jpg?v=1795047706",
+      "category": "Camasa Unisex",
+      "size": "XS",
+      "hours": 1.5
+    },
+    {
       "productId": "gid://shopify/Product/15446025503044",
       "title": "Retro Pop Windbreaker",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_retro_windbreaker_M1.jpg?v=1769543665",
       "category": "Windbreaker",
       "size": "M",
       "hours": 2.5
+    },
+    {
+      "productId": "gid://shopify/Product/7820223250669",
+      "title": "Oversized Black T-shirt Superwoman",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_oversizedtshirt_superwoman_c8bc9810-f5c7-4365-913c-cce6077b7547.jpg?v=1769599859",
+      "category": "Tricou simplu",
+      "size": "M",
+      "hours": 0.6667
     },
     {
       "productId": "gid://shopify/Product/15412640219460",
@@ -135,7 +136,7 @@
     }
   ],
   "felicia": {
-    "hours": 8.17,
+    "hours": 8.83,
     "capacity": 7.2,
     "items": [
       {
@@ -149,65 +150,80 @@
         "orderLinks": []
       },
       {
-        "title": "02. H Aria XL + M",
+        "title": "02. T Maro 2XS",
+        "hours": 1.33,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236066",
+        "orderLinks": [
+          {
+            "name": "#236066",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439447310660",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "03. T Offwhite 2L + XXL",
         "hours": 2,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236022, #236031",
+        "orderName": "#236051, #236058, #236060",
         "orderLinks": [
           {
-            "name": "#236022",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11390305632580",
+            "name": "#236051",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11430577537348",
             "cod": false
           },
           {
-            "name": "#236031",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11403991941444",
+            "name": "#236058",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
+            "cod": false
+          },
+          {
+            "name": "#236060",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11436872270148",
             "cod": false
           }
         ]
       },
       {
-        "title": "03. H negru L",
+        "title": "04. H offwhite S",
         "hours": 1,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236036",
+        "orderName": "#236062",
         "orderLinks": [
           {
-            "name": "#236036",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11412002472260",
+            "name": "#236062",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11437761560900",
             "cod": false
           }
         ]
       },
       {
-        "title": "04. B rupta galbena XS-S",
-        "hours": 2.67,
+        "title": "05. B rupta galbena XS-S",
+        "hours": 2,
         "tags": [
           "shopify",
           "predicted"
         ],
-        "orderName": "#236039, #236061",
+        "orderName": "#236039",
         "orderLinks": [
           {
             "name": "#236039",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
             "cod": false
-          },
-          {
-            "name": "#236061",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11437190906180",
-            "cod": true
           }
         ]
       }
     ]
   },
   "flori": {
-    "hours": 8,
+    "hours": 9,
     "capacity": 7.2,
     "items": [
       {
@@ -252,46 +268,51 @@
         ]
       },
       {
-        "title": "03. C maneci detasate maro inchis XS + S",
-        "hours": 3,
+        "title": "03. H Aria M",
+        "hours": 1,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236034, ds-ayro-594-414784173",
+        "orderName": "#236031",
         "orderLinks": [
           {
-            "name": "#236034",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11408102293828",
-            "cod": false
-          },
-          {
-            "name": "ds-ayro-594-414784173",
-            "url": null,
+            "name": "#236031",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11403991941444",
             "cod": false
           }
         ]
       },
       {
-        "title": "04. T Offwhite 2L + XXL",
+        "title": "04. P Drept negru femei MG S",
         "hours": 2,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236051, #236058, #236060",
+        "orderName": "#236039",
         "orderLinks": [
           {
-            "name": "#236051",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11430577537348",
+            "name": "#236039",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "05. Double Sleeve Negru MG Vitamin S + L",
+        "hours": 3,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236039, #236067",
+        "orderLinks": [
+          {
+            "name": "#236039",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
             "cod": false
           },
           {
-            "name": "#236058",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
-            "cod": false
-          },
-          {
-            "name": "#236060",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11436872270148",
+            "name": "#236067",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439545221444",
             "cod": false
           }
         ]
@@ -375,17 +396,12 @@
       ]
     },
     {
-      "name": "T XL + L",
-      "orderName": "#236039, #236061",
+      "name": "T Maro 2XS",
+      "orderName": "#236066",
       "orderLinks": [
         {
-          "name": "#236039",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
-          "cod": false
-        },
-        {
-          "name": "#236061",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11437190906180",
+          "name": "#236066",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439447310660",
           "cod": true
         }
       ],
@@ -397,56 +413,12 @@
       ]
     },
     {
-      "name": "H Aria XL + M",
-      "orderName": "#236022, #236031",
+      "name": "H Aria M",
+      "orderName": "#236031",
       "orderLinks": [
-        {
-          "name": "#236022",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11390305632580",
-          "cod": false
-        },
         {
           "name": "#236031",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11403991941444",
-          "cod": false
-        }
-      ],
-      "category": "Hanorac bumbac",
-      "hours": 2,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "C maneci detasate maro inchis XS + S",
-      "orderName": "#236034, ds-ayro-594-414784173",
-      "orderLinks": [
-        {
-          "name": "#236034",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11408102293828",
-          "cod": false
-        },
-        {
-          "name": "ds-ayro-594-414784173",
-          "url": null,
-          "cod": false
-        }
-      ],
-      "category": "Camasa Unisex",
-      "hours": 3,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "H negru L",
-      "orderName": "#236036",
-      "orderLinks": [
-        {
-          "name": "#236036",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11412002472260",
           "cod": false
         }
       ],
@@ -458,7 +430,7 @@
       ]
     },
     {
-      "name": "Double Sleeve Negru MG Vitamin S",
+      "name": "T XL",
       "orderName": "#236039",
       "orderLinks": [
         {
@@ -467,8 +439,30 @@
           "cod": false
         }
       ],
+      "category": "Tricou simplu",
+      "hours": 0.6667,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "Double Sleeve Negru MG Vitamin S + L",
+      "orderName": "#236039, #236067",
+      "orderLinks": [
+        {
+          "name": "#236039",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
+          "cod": false
+        },
+        {
+          "name": "#236067",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439545221444",
+          "cod": false
+        }
+      ],
       "category": "Double sleeve",
-      "hours": 1.5,
+      "hours": 3,
       "leftover": false,
       "tags": [
         "shopify"
@@ -547,6 +541,40 @@
       ],
       "category": "Hanorac bumbac",
       "hours": 1,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "P Drept MG L",
+      "orderName": "#236067",
+      "orderLinks": [
+        {
+          "name": "#236067",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439545221444",
+          "cod": false
+        }
+      ],
+      "category": "Pantalon drept",
+      "hours": 2,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "C Blue L",
+      "orderName": "#236068",
+      "orderLinks": [
+        {
+          "name": "#236068",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439800680772",
+          "cod": false
+        }
+      ],
+      "category": "Camasa Unisex",
+      "hours": 1.5,
       "leftover": false,
       "tags": [
         "shopify"
