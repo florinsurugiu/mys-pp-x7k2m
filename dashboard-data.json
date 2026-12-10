@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-09T13:45:13.809Z",
-  "planDate": "2026-12-09",
+  "generatedAt": "2026-12-10T04:42:04.083Z",
+  "planDate": "2026-12-10",
   "unmatchedProducts": [
     "[#236032] Black Beanie",
     "[#236032] MY Gloves",
@@ -9,9 +9,18 @@
     "[#236032] Blue  Windbreaker",
     "[#236041] Complex Minds Brown Checkered Shirt",
     "[#236054] Après Ski Instructor Hoodie",
-    "Retro Windbreaker"
+    "Oversized Yellow Cotton Dystopia Sweater W",
+    "Oversized Black T-Shirt With Good Karma Design W"
   ],
   "predictionIdeas": [
+    {
+      "productId": "gid://shopify/Product/7837777559789",
+      "title": "Statue DOER  Windbreaker",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_statue_windbreaker.jpg?v=1769608673",
+      "category": "Windbreaker",
+      "size": "S",
+      "hours": 2.5
+    },
     {
       "productId": "gid://shopify/Product/15417916752196",
       "title": "MG Black Straight Sweatpants",
@@ -51,22 +60,6 @@
       "category": "Windbreaker",
       "size": "M",
       "hours": 2.5
-    },
-    {
-      "productId": "gid://shopify/Product/15421171990852",
-      "title": "Dystopia Pink Oversized Sweater",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated821.jpg?v=1767033677",
-      "category": "Hanorac bumbac",
-      "size": "S",
-      "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/14982879248708",
-      "title": "Dystopia White Oversized Sweater",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dystopia-white-oversized-sweater_editorial-trepte.jpg?v=1794269768",
-      "category": "Bluza inimioara / obsidian",
-      "size": "S",
-      "hours": 1.5
     },
     {
       "productId": "gid://shopify/Product/15412640219460",
@@ -131,10 +124,18 @@
       "category": "Windbreaker",
       "size": "S",
       "hours": 2.5
+    },
+    {
+      "productId": "gid://shopify/Product/15056634904900",
+      "title": "Miau Miau Oversized Ivory T-shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated203.jpg?v=1766270039",
+      "category": "Tricou simplu",
+      "size": "XS",
+      "hours": 0.6667
     }
   ],
   "felicia": {
-    "hours": 8.25,
+    "hours": 8.17,
     "capacity": 7.2,
     "items": [
       {
@@ -148,22 +149,7 @@
         "orderLinks": []
       },
       {
-        "title": "02. Pant albastru Trousers Graffiti L",
-        "hours": 1.25,
-        "tags": [
-          "wb"
-        ],
-        "orderName": "WB#3570807",
-        "orderLinks": [
-          {
-            "name": "WB#3570807",
-            "url": null,
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. H Aria XL + M",
+        "title": "02. H Aria XL + M",
         "hours": 2,
         "tags": [
           "shopify"
@@ -183,7 +169,7 @@
         ]
       },
       {
-        "title": "04. H negru L",
+        "title": "03. H negru L",
         "hours": 1,
         "tags": [
           "shopify"
@@ -198,17 +184,23 @@
         ]
       },
       {
-        "title": "05. Double Sleeve Negru MG Vitamin S",
-        "hours": 1.5,
+        "title": "04. B rupta galbena XS-S",
+        "hours": 2.67,
         "tags": [
-          "shopify"
+          "shopify",
+          "predicted"
         ],
-        "orderName": "#236039",
+        "orderName": "#236039, #236061",
         "orderLinks": [
           {
             "name": "#236039",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
             "cod": false
+          },
+          {
+            "name": "#236061",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11437190906180",
+            "cod": true
           }
         ]
       }
@@ -244,7 +236,23 @@
         ]
       },
       {
-        "title": "02. C maneci detasate maro inchis XS + S",
+        "title": "02. T negru S",
+        "hours": 1.33,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236058",
+        "orderLinks": [
+          {
+            "name": "#236058",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. C maneci detasate maro inchis XS + S",
         "hours": 3,
         "tags": [
           "shopify"
@@ -264,23 +272,26 @@
         ]
       },
       {
-        "title": "03. T negru S",
-        "hours": 3.33,
+        "title": "04. T Offwhite 2L + XXL",
+        "hours": 2,
         "tags": [
-          "shopify",
-          "buffer",
-          "predicted"
+          "shopify"
         ],
-        "orderName": "#236058, #236039",
+        "orderName": "#236051, #236058, #236060",
         "orderLinks": [
+          {
+            "name": "#236051",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11430577537348",
+            "cod": false
+          },
           {
             "name": "#236058",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
             "cod": false
           },
           {
-            "name": "#236039",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
+            "name": "#236060",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11436872270148",
             "cod": false
           }
         ]
@@ -364,20 +375,25 @@
       ]
     },
     {
-      "name": "Pant albastru Trousers Graffiti L",
-      "orderName": "WB#3570807",
+      "name": "T XL + L",
+      "orderName": "#236039, #236061",
       "orderLinks": [
         {
-          "name": "WB#3570807",
-          "url": null,
+          "name": "#236039",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
           "cod": false
+        },
+        {
+          "name": "#236061",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11437190906180",
+          "cod": true
         }
       ],
-      "category": "Pantaloni lungi full print",
-      "hours": 1.25,
+      "category": "Tricou simplu",
+      "hours": 1.3334,
       "leftover": false,
       "tags": [
-        "wb"
+        "shopify"
       ]
     },
     {
@@ -442,23 +458,6 @@
       ]
     },
     {
-      "name": "T XL",
-      "orderName": "#236039",
-      "orderLinks": [
-        {
-          "name": "#236039",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11422543839556",
-          "cod": false
-        }
-      ],
-      "category": "Tricou simplu",
-      "hours": 0.6667,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
       "name": "Double Sleeve Negru MG Vitamin S",
       "orderName": "#236039",
       "orderLinks": [
@@ -493,8 +492,8 @@
       ]
     },
     {
-      "name": "T Offwhite L + XXL",
-      "orderName": "#236051, #236058",
+      "name": "T Offwhite 2L + XXL",
+      "orderName": "#236051, #236058, #236060",
       "orderLinks": [
         {
           "name": "#236051",
@@ -505,10 +504,15 @@
           "name": "#236058",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
           "cod": false
+        },
+        {
+          "name": "#236060",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11436872270148",
+          "cod": false
         }
       ],
       "category": "Tricou simplu",
-      "hours": 1.3334,
+      "hours": 2.0000999999999998,
       "leftover": false,
       "tags": [
         "shopify"
@@ -521,6 +525,23 @@
         {
           "name": "#236057",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435418878276",
+          "cod": false
+        }
+      ],
+      "category": "Hanorac bumbac",
+      "hours": 1,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "H offwhite S",
+      "orderName": "#236062",
+      "orderLinks": [
+        {
+          "name": "#236062",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11437761560900",
           "cod": false
         }
       ],
