@@ -1,21 +1,10 @@
 {
-  "generatedAt": "2026-12-10T15:58:34.054Z",
+  "generatedAt": "2026-12-11T08:02:32.941Z",
   "lookbackDays": 30,
   "currency": "RON",
   "adAccountCurrency": "EUR",
   "fxRate": 5.3495,
   "days": [
-    {
-      "date": "2026-11-10",
-      "revenue": 2572.3,
-      "cogs": 1034.65,
-      "shipping": 0,
-      "adSpend": 474.39,
-      "grossProfit": 1537.65,
-      "netProfit": 1063.26,
-      "roas": 5.42,
-      "unknownCostUnits": 3
-    },
     {
       "date": "2026-11-11",
       "revenue": 395.1,
@@ -329,9 +318,9 @@
       "revenue": 2066.95,
       "cogs": 1406.6,
       "shipping": 0,
-      "adSpend": 448.72,
+      "adSpend": 448.77,
       "grossProfit": 660.35,
-      "netProfit": 211.63,
+      "netProfit": 211.58,
       "roas": 4.61,
       "unknownCostUnits": 0
     },
@@ -340,19 +329,30 @@
       "revenue": 3488.04,
       "cogs": 952.63,
       "shipping": 83.3,
-      "adSpend": 232.28,
+      "adSpend": 357.72,
       "grossProfit": 2452.11,
-      "netProfit": 2219.83,
-      "roas": 15.02,
+      "netProfit": 2094.39,
+      "roas": 9.75,
       "unknownCostUnits": 4
+    },
+    {
+      "date": "2026-12-11",
+      "revenue": 1016.21,
+      "cogs": 363.94,
+      "shipping": 83.3,
+      "adSpend": 47.66,
+      "grossProfit": 568.97,
+      "netProfit": 521.31,
+      "roas": 21.32,
+      "unknownCostUnits": 0
     }
   ],
   "campaigns": [
     {
       "name": "RO 26  march",
-      "spend": 12917.01,
-      "purchases": 82,
-      "metaRoas": 2.780802
+      "spend": 12683.66,
+      "purchases": 80,
+      "metaRoas": 2.732109
     }
   ],
   "months": {
@@ -367,14 +367,14 @@
       "lastDay": "2026-11-30"
     },
     "2026-12": {
-      "revenue": 23393.23,
-      "cogs": 8974.57,
-      "shipping": 499.8,
-      "adSpend": 3922.95,
-      "orders": 47,
+      "revenue": 24409.44,
+      "cogs": 9338.51,
+      "shipping": 583.1,
+      "adSpend": 4096.11,
+      "orders": 49,
       "unknownCostUnits": 12,
       "firstDay": "2026-12-01",
-      "lastDay": "2026-12-10"
+      "lastDay": "2026-12-11"
     }
   }
 }
