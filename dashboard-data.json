@@ -1,12 +1,20 @@
 {
-  "generatedAt": "2026-12-11T10:35:06.073Z",
-  "planDate": "2026-12-11",
+  "generatedAt": "2026-12-12T03:47:03.950Z",
+  "planDate": "2026-12-14",
   "unmatchedProducts": [
     "[#236041] Complex Minds Brown Checkered Shirt",
     "[#236064] Interchangable Patches Off-White Hoodie",
     "[#236066] Lost Grey Oversized T-Shirt",
     "[#236067] Tricou Oversized Personalizat",
     "[#236070] Dystopia Yellow Oversized Sweater",
+    "[#236073] Complex Minds Brown Checkered Shirt",
+    "[#236075] Complex Minds Brown Checkered Shirt",
+    "[#236076] Black Friday Gift",
+    "[#236077] Clown Oversized Black T-shirt",
+    "[#236079] Dystopia Yellow Oversized Sweater",
+    "[#236080] Fragmented Sleeves Shirt B/W",
+    "[#236081] Overthink Club Brown T-Shirt",
+    "[#236081] MSPCT Patch Black Tee",
     "Aria Scarf Hoodie W"
   ],
   "predictionIdeas": [
@@ -25,14 +33,6 @@
       "category": "Windbreaker",
       "size": "S",
       "hours": 2.5
-    },
-    {
-      "productId": "gid://shopify/Product/15419494531396",
-      "title": "Aria Scarf Hoodie",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated784.jpg?v=1766876426",
-      "category": "Hanorac bumbac",
-      "size": "L",
-      "hours": 1
     },
     {
       "productId": "gid://shopify/Product/15572095795524",
@@ -69,7 +69,7 @@
     {
       "productId": "gid://shopify/Product/15573327249732",
       "title": "Reality Grey Oversized T-Shirt",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/reality-grey-oversized-t-shirt_01_him-back.jpg?v=1796738576",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/reality-grey-oversized-t-shirt-men-v2_01_back-white.jpg?v=1796995513",
       "category": "Tricou simplu",
       "size": "L",
       "hours": 0.6667
@@ -129,10 +129,18 @@
       "category": "Camasa scurta",
       "size": "M",
       "hours": 1.4167
+    },
+    {
+      "productId": "gid://shopify/Product/15416166285636",
+      "title": "Noa Checkered Windbreaker",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated440.jpg?v=1766524137",
+      "category": "Windbreaker",
+      "size": "M",
+      "hours": 2.5
     }
   ],
   "felicia": {
-    "hours": 8.33,
+    "hours": 8.5,
     "capacity": 7.2,
     "items": [
       {
@@ -146,58 +154,13 @@
         "orderLinks": []
       },
       {
-        "title": "02. H layers M (carouri rosii)",
-        "hours": 1,
+        "title": "02. T negru L",
+        "hours": 1.33,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236045",
-        "orderLinks": [
-          {
-            "name": "#236045",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427858612548",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. B Love S",
-        "hours": 1,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236057",
-        "orderLinks": [
-          {
-            "name": "#236057",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435418878276",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "04. Double Sleeve Negru MG Vitamin L",
-        "hours": 1.5,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236067",
-        "orderLinks": [
-          {
-            "name": "#236067",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439545221444",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "05. T Alb XXL + L",
-        "hours": 1.33,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236058, #236060",
+        "orderName": "#236058, ds-aycz-554-415190886",
         "orderLinks": [
           {
             "name": "#236058",
@@ -205,80 +168,39 @@
             "cod": false
           },
           {
-            "name": "#236060",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11436872270148",
+            "name": "ds-aycz-554-415190886",
+            "url": null,
             "cod": false
           }
         ]
       },
       {
-        "title": "06. H offwhite S",
-        "hours": 1,
+        "title": "03. T Negru M + 2 buc XL + L",
+        "hours": 2.67,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236062",
+        "orderName": "ds-aycz-554-415190886, #236077, #236082",
         "orderLinks": [
           {
-            "name": "#236062",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11437761560900",
-            "cod": false
-          }
-        ]
-      }
-    ]
-  },
-  "flori": {
-    "hours": 8.17,
-    "capacity": 7.2,
-    "items": [
-      {
-        "title": "05. T offwhite M ",
-        "hours": 0.67,
-        "tags": [
-          "leftover",
-          "asana",
-          "buffer"
-        ]
-      },
-      {
-        "title": "01. T negru S",
-        "hours": 2,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236058, #236072",
-        "orderLinks": [
-          {
-            "name": "#236058",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
+            "name": "ds-aycz-554-415190886",
+            "url": null,
             "cod": false
           },
           {
-            "name": "#236072",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11441732747588",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "02. T Maro 2XS",
-        "hours": 1.33,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236066",
-        "orderLinks": [
+            "name": "#236077",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11442956632388",
+            "cod": true
+          },
           {
-            "name": "#236066",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439447310660",
+            "name": "#236082",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444104462660",
             "cod": true
           }
         ]
       },
       {
-        "title": "03. H Layers V2 M + S",
+        "title": "04. H Layers V2 M + S",
         "hours": 2,
         "tags": [
           "shopify"
@@ -296,34 +218,106 @@
             "cod": false
           }
         ]
+      }
+    ]
+  },
+  "flori": {
+    "hours": 8.33,
+    "capacity": 7.2,
+    "items": [
+      {
+        "title": "05. T offwhite M ",
+        "hours": 0.67,
+        "tags": [
+          "leftover",
+          "asana",
+          "buffer"
+        ]
       },
       {
-        "title": "04. C Blue L",
-        "hours": 1.5,
+        "title": "01. H layers M (carouri rosii)",
+        "hours": 1,
         "tags": [
-          "shopify"
+          "shopify",
+          "buffer"
         ],
-        "orderName": "#236068",
+        "orderName": "#236045",
         "orderLinks": [
           {
-            "name": "#236068",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439800680772",
+            "name": "#236045",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11427858612548",
             "cod": false
           }
         ]
       },
       {
-        "title": "05. T Gri S",
-        "hours": 0.67,
+        "title": "02. T offwhite M",
+        "hours": 2,
         "tags": [
-          "shopify"
+          "shopify",
+          "buffer"
         ],
-        "orderName": "#236072",
+        "orderName": "#236076, #236058, #236072",
         "orderLinks": [
+          {
+            "name": "#236076",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11442738495812",
+            "cod": true
+          },
+          {
+            "name": "#236058",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
+            "cod": false
+          },
           {
             "name": "#236072",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11441732747588",
             "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. T Alb XXL + 2L + M + S",
+        "hours": 3.33,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236058, #236060, ds-aycz-554-415190886, #236082",
+        "orderLinks": [
+          {
+            "name": "#236058",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
+            "cod": false
+          },
+          {
+            "name": "#236060",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11436872270148",
+            "cod": false
+          },
+          {
+            "name": "ds-aycz-554-415190886",
+            "url": null,
+            "cod": false
+          },
+          {
+            "name": "#236082",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444104462660",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "04. T Maro 2XS",
+        "hours": 1.33,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236066",
+        "orderLinks": [
+          {
+            "name": "#236066",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439447310660",
+            "cod": true
           }
         ]
       }
@@ -406,6 +400,65 @@
       ]
     },
     {
+      "name": "T Negru M + 2 buc XL + L",
+      "orderName": "ds-aycz-554-415190886, #236077, #236082",
+      "orderLinks": [
+        {
+          "name": "ds-aycz-554-415190886",
+          "url": null,
+          "cod": false
+        },
+        {
+          "name": "#236077",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11442956632388",
+          "cod": true
+        },
+        {
+          "name": "#236082",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444104462660",
+          "cod": true
+        }
+      ],
+      "category": "Tricou simplu",
+      "hours": 2.6668,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "T Alb XXL + 2L + M + S",
+      "orderName": "#236058, #236060, ds-aycz-554-415190886, #236082",
+      "orderLinks": [
+        {
+          "name": "#236058",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
+          "cod": false
+        },
+        {
+          "name": "#236060",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11436872270148",
+          "cod": false
+        },
+        {
+          "name": "ds-aycz-554-415190886",
+          "url": null,
+          "cod": false
+        },
+        {
+          "name": "#236082",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444104462660",
+          "cod": true
+        }
+      ],
+      "category": "Tricou simplu",
+      "hours": 3.3335,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
       "name": "T Maro 2XS",
       "orderName": "#236066",
       "orderLinks": [
@@ -445,6 +498,28 @@
       ]
     },
     {
+      "name": "H Fume L + S",
+      "orderName": "#236076, #236078",
+      "orderLinks": [
+        {
+          "name": "#236076",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11442738495812",
+          "cod": true
+        },
+        {
+          "name": "#236078",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11443240665412",
+          "cod": false
+        }
+      ],
+      "category": "Hanorac bumbac",
+      "hours": 2,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
       "name": "B Love S",
       "orderName": "#236057",
       "orderLinks": [
@@ -456,28 +531,6 @@
       ],
       "category": "Hanorac bumbac",
       "hours": 1,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "T Alb XXL + L",
-      "orderName": "#236058, #236060",
-      "orderLinks": [
-        {
-          "name": "#236058",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11435725455684",
-          "cod": false
-        },
-        {
-          "name": "#236060",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11436872270148",
-          "cod": false
-        }
-      ],
-      "category": "Tricou simplu",
-      "hours": 1.3334,
       "leftover": false,
       "tags": [
         "shopify"
@@ -581,16 +634,6 @@
       ]
     },
     {
-      "gid": "1219438126727755",
-      "name": "T offwhite M",
-      "orderName": null,
-      "category": "Tricou simplu",
-      "tags": [
-        "predicted",
-        "asana"
-      ]
-    },
-    {
       "gid": "1219158558743855",
       "name": "C albastra L ",
       "orderName": null,
@@ -623,16 +666,6 @@
     {
       "gid": "1218481540198823",
       "name": "T alb XXL",
-      "orderName": null,
-      "category": "Tricou simplu",
-      "tags": [
-        "predicted",
-        "asana"
-      ]
-    },
-    {
-      "gid": "1218075096218267",
-      "name": "T negru L circus (printat)",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
