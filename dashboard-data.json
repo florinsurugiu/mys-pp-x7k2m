@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T20:37:28.364Z",
-  "planDate": "2026-12-17",
+  "generatedAt": "2026-12-17T23:56:27.444Z",
+  "planDate": "2026-12-18",
   "unmatchedProducts": [
     "[#236070] Dystopia Yellow Oversized Sweater",
     "[#236079] Dystopia Yellow Oversized Sweater",
@@ -137,7 +137,7 @@
     }
   ],
   "felicia": {
-    "hours": 8.5,
+    "hours": 8.83,
     "capacity": 7.2,
     "items": [
       {
@@ -212,16 +212,16 @@
         ]
       },
       {
-        "title": "04. T Split Alb M",
-        "hours": 0.67,
+        "title": "04. H Fume S",
+        "hours": 1,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236085",
+        "orderName": "#236078",
         "orderLinks": [
           {
-            "name": "#236085",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444511834436",
+            "name": "#236078",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11443240665412",
             "cod": false
           }
         ]
@@ -229,7 +229,7 @@
     ]
   },
   "flori": {
-    "hours": 8.67,
+    "hours": 8.92,
     "capacity": 7.2,
     "items": [
       {
@@ -307,7 +307,22 @@
         ]
       },
       {
-        "title": "05. C Blue L",
+        "title": "05. P Botanical XS",
+        "hours": 1.25,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "ds-aycz-554-416289636",
+        "orderLinks": [
+          {
+            "name": "ds-aycz-554-416289636",
+            "url": null,
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "06. C Blue L",
         "hours": 1.5,
         "tags": [
           "shopify"
@@ -317,21 +332,6 @@
           {
             "name": "#236068",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439800680772",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "06. H Fume S",
-        "hours": 1,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236078",
-        "orderLinks": [
-          {
-            "name": "#236078",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11443240665412",
             "cod": false
           }
         ]
@@ -512,6 +512,23 @@
       ],
       "category": "Hanorac bumbac",
       "hours": 1,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "P Botanical XS",
+      "orderName": "ds-aycz-554-416289636",
+      "orderLinks": [
+        {
+          "name": "ds-aycz-554-416289636",
+          "url": null,
+          "cod": false
+        }
+      ],
+      "category": "Pantaloni lungi full print",
+      "hours": 1.25,
       "leftover": false,
       "tags": [
         "shopify"
