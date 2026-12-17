@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:39:42.164Z",
+  "generatedAt": "2026-12-17T08:54:28.289Z",
   "lookbackDays": 30,
   "currency": "RON",
   "adAccountCurrency": "EUR",
@@ -329,10 +329,10 @@
       "revenue": 1206.8,
       "cogs": 526.32,
       "shipping": 0,
-      "adSpend": 437.07,
+      "adSpend": 440.33,
       "grossProfit": 680.48,
-      "netProfit": 243.41,
-      "roas": 2.76,
+      "netProfit": 240.15,
+      "roas": 2.74,
       "unknownCostUnits": 0
     },
     {
@@ -340,19 +340,19 @@
       "revenue": 741.76,
       "cogs": 208.84,
       "shipping": 0,
-      "adSpend": 21.6,
+      "adSpend": 45.5,
       "grossProfit": 532.92,
-      "netProfit": 511.32,
-      "roas": 34.34,
+      "netProfit": 487.42,
+      "roas": 16.3,
       "unknownCostUnits": 0
     }
   ],
   "campaigns": [
     {
       "name": "RO 26  march",
-      "spend": 12244.32,
+      "spend": 12271.49,
       "purchases": 90,
-      "metaRoas": 3.053801
+      "metaRoas": 3.047042
     }
   ],
   "months": {
@@ -370,7 +370,7 @@
       "revenue": 56651.44,
       "cogs": 17725.76,
       "shipping": 1332.8,
-      "adSpend": 6488.28,
+      "adSpend": 6515.44,
       "orders": 94,
       "unknownCostUnits": 23,
       "firstDay": "2026-12-01",
