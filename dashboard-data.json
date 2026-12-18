@@ -1,9 +1,7 @@
 {
-  "generatedAt": "2026-12-18T05:01:55.185Z",
+  "generatedAt": "2026-12-18T11:10:38.210Z",
   "planDate": "2026-12-18",
   "unmatchedProducts": [
-    "[#236070] Dystopia Yellow Oversized Sweater",
-    "[#236079] Dystopia Yellow Oversized Sweater",
     "[#236081] Overthink Club Brown T-Shirt",
     "[#236081] MSPCT Patch Black Tee",
     "[#236094] MYSTUDIOS Black Oversized Tee",
@@ -12,7 +10,10 @@
     "[#236100] Dystopia Yellow Oversized Sweater",
     "[#236110] Atelier Grey Oversized T-Shirt",
     "[#236115] Clown Oversized Black T-shirt",
-    "Aria Scarf Hoodie W"
+    "[#236121] Complex Minds B/W Checkered Shirt",
+    "[#236122] Après Ski Instructor Hoodie",
+    "Oversized White T-Shirt - Circus - Monkeys W",
+    "Oversized White T-Shirt - Way Through Quote W"
   ],
   "predictionIdeas": [
     {
@@ -24,12 +25,12 @@
       "hours": 1
     },
     {
-      "productId": "gid://shopify/Product/15417916752196",
-      "title": "MG Black Straight Sweatpants",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dept-black-hoodie_editorial-strada_81452d0a-ce0c-4807-850d-8c40a937cf51.jpg?v=1794307058",
-      "category": "Pantalon drept",
-      "size": "M",
-      "hours": 2
+      "productId": "gid://shopify/Product/15616900333892",
+      "title": "Blue Stripes Oversized Shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20260720_102604_1d3bcb28-8db3-428e-9aa0-82003a7c5247.jpg?v=1786555666",
+      "category": "Camasa Unisex",
+      "size": "L",
+      "hours": 1.5
     },
     {
       "productId": "gid://shopify/Product/15446025503044",
@@ -137,7 +138,7 @@
     }
   ],
   "felicia": {
-    "hours": 8.83,
+    "hours": 7.5,
     "capacity": 7.2,
     "items": [
       {
@@ -152,22 +153,113 @@
       },
       {
         "title": "02. T negru XXL",
-        "hours": 0.67,
+        "hours": 1.33,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236112",
+        "orderName": "#236112, #236098",
         "orderLinks": [
           {
             "name": "#236112",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11456589234500",
             "cod": true
+          },
+          {
+            "name": "#236098",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11452842508612",
+            "cod": true
           }
         ]
       },
       {
-        "title": "03. T Alb 3L + 2 buc XL + S + M",
+        "title": "03. H offwhite M + S",
+        "hours": 2,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236101, #236106",
+        "orderLinks": [
+          {
+            "name": "#236101",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11453439574340",
+            "cod": true
+          },
+          {
+            "name": "#236106",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454404002116",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "04. H Fume S",
+        "hours": 1,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236078",
+        "orderLinks": [
+          {
+            "name": "#236078",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11443240665412",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "05. T Split Alb M",
+        "hours": 0.67,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236085",
+        "orderLinks": [
+          {
+            "name": "#236085",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444511834436",
+            "cod": false
+          }
+        ]
+      }
+    ]
+  },
+  "flori": {
+    "hours": 7.67,
+    "capacity": 7.2,
+    "items": [
+      {
+        "title": "05. T offwhite M ",
+        "hours": 0.67,
+        "tags": [
+          "leftover",
+          "asana",
+          "buffer"
+        ]
+      },
+      {
+        "title": "01. T negru S",
+        "hours": 1.33,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236082, #236098",
+        "orderLinks": [
+          {
+            "name": "#236082",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444104462660",
+            "cod": true
+          },
+          {
+            "name": "#236098",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11452842508612",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "02. T Alb 3L + 2 buc XL + S + M",
         "hours": 4.67,
         "tags": [
           "shopify"
@@ -212,87 +304,7 @@
         ]
       },
       {
-        "title": "04. H Fume S",
-        "hours": 1,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236078",
-        "orderLinks": [
-          {
-            "name": "#236078",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11443240665412",
-            "cod": false
-          }
-        ]
-      }
-    ]
-  },
-  "flori": {
-    "hours": 8.92,
-    "capacity": 7.2,
-    "items": [
-      {
-        "title": "01. H offwhite 2M + S",
-        "hours": 2.67,
-        "tags": [
-          "leftover",
-          "asana",
-          "buffer",
-          "shopify"
-        ],
-        "orderName": "#236101, #236106",
-        "orderLinks": [
-          {
-            "name": "#236101",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11453439574340",
-            "cod": true
-          },
-          {
-            "name": "#236106",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454404002116",
-            "cod": true
-          }
-        ]
-      },
-      {
-        "title": "02. T offwhite M",
-        "hours": 2,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236098, #236082",
-        "orderLinks": [
-          {
-            "name": "#236098",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11452842508612",
-            "cod": true
-          },
-          {
-            "name": "#236082",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444104462660",
-            "cod": true
-          }
-        ]
-      },
-      {
-        "title": "03. Fusta Fundite L",
-        "hours": 0.5,
-        "tags": [
-          "wb"
-        ],
-        "orderName": "WB#3593797",
-        "orderLinks": [
-          {
-            "name": "WB#3593797",
-            "url": null,
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "04. H negru XL",
+        "title": "03. H negru XL",
         "hours": 1,
         "tags": [
           "shopify"
@@ -303,36 +315,6 @@
             "name": "#236115",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11457796014404",
             "cod": true
-          }
-        ]
-      },
-      {
-        "title": "05. P Botanical XS",
-        "hours": 1.25,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "ds-aycz-554-416289636",
-        "orderLinks": [
-          {
-            "name": "ds-aycz-554-416289636",
-            "url": null,
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "06. C Blue L",
-        "hours": 1.5,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236068",
-        "orderLinks": [
-          {
-            "name": "#236068",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439800680772",
-            "cod": false
           }
         ]
       }
@@ -412,23 +394,6 @@
         "leftover",
         "asana",
         "predicted"
-      ]
-    },
-    {
-      "name": "Fusta Fundite L",
-      "orderName": "WB#3593797",
-      "orderLinks": [
-        {
-          "name": "WB#3593797",
-          "url": null,
-          "cod": false
-        }
-      ],
-      "category": "Fusta PoCola",
-      "hours": 0.5,
-      "leftover": false,
-      "tags": [
-        "wb"
       ]
     },
     {
@@ -512,40 +477,6 @@
       ],
       "category": "Hanorac bumbac",
       "hours": 1,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "P Botanical XS",
-      "orderName": "ds-aycz-554-416289636",
-      "orderLinks": [
-        {
-          "name": "ds-aycz-554-416289636",
-          "url": null,
-          "cod": false
-        }
-      ],
-      "category": "Pantaloni lungi full print",
-      "hours": 1.25,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "C Blue L",
-      "orderName": "#236068",
-      "orderLinks": [
-        {
-          "name": "#236068",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11439800680772",
-          "cod": false
-        }
-      ],
-      "category": "Camasa Unisex",
-      "hours": 1.5,
       "leftover": false,
       "tags": [
         "shopify"
@@ -676,17 +607,39 @@
       ]
     },
     {
-      "name": "Double Sleeve Negru MG Vitamin XL",
-      "orderName": "#236119",
+      "name": "Double Sleeve Negru MG Vitamin XL + M",
+      "orderName": "#236119, #236121",
       "orderLinks": [
         {
           "name": "#236119",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11461337350468",
           "cod": false
+        },
+        {
+          "name": "#236121",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11462102122820",
+          "cod": false
         }
       ],
       "category": "Double sleeve",
-      "hours": 1.5,
+      "hours": 3,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "P Drept MG M",
+      "orderName": "#236121",
+      "orderLinks": [
+        {
+          "name": "#236121",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11462102122820",
+          "cod": false
+        }
+      ],
+      "category": "Pantalon drept",
+      "hours": 2,
       "leftover": false,
       "tags": [
         "shopify"
