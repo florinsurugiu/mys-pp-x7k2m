@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T19:43:32.313Z",
+  "generatedAt": "2026-12-19T22:36:01.032Z",
   "planDate": "2026-12-21",
   "unmatchedProducts": [
     "[#236094] MYSTUDIOS Black Oversized Tee",
@@ -28,14 +28,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated547.jpg?v=1766695445",
       "category": "Hanorac bumbac",
       "size": "S",
-      "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/15417796133188",
-      "title": "3-in-1 Layered Hoodie V2",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated538.jpg?v=1766694549",
-      "category": "Hanorac bumbac",
-      "size": "M",
       "hours": 1
     },
     {
@@ -133,24 +125,59 @@
       "category": "Tricou simplu",
       "size": "M",
       "hours": 0.6667
+    },
+    {
+      "productId": "gid://shopify/Product/8888098619716",
+      "title": "Ivory T-shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20260826_205443_79f01467-c4b8-41bc-842e-7caad7f75630.jpg?v=1787779168",
+      "category": "Tricou raiat",
+      "size": "XL",
+      "hours": 1
     }
   ],
   "felicia": {
-    "hours": 7.5,
+    "hours": 7.33,
     "capacity": 7.2,
     "items": [
       {
-        "title": "01. W animal print S",
-        "hours": 2.5,
+        "title": "01. H layers M (carouri rosii)",
+        "hours": 1,
         "tags": [
-          "wb",
+          "shopify",
           "buffer"
         ],
-        "orderName": null,
-        "orderLinks": []
+        "orderName": "#236129",
+        "orderLinks": [
+          {
+            "name": "#236129",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11466948444484",
+            "cod": false
+          }
+        ]
       },
       {
-        "title": "02. H negru XL",
+        "title": "02. T negru L",
+        "hours": 1.33,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236112, #236126",
+        "orderLinks": [
+          {
+            "name": "#236112",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11456589234500",
+            "cod": true
+          },
+          {
+            "name": "#236126",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11465097871684",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. H negru XL",
         "hours": 1,
         "tags": [
           "shopify"
@@ -165,7 +192,22 @@
         ]
       },
       {
-        "title": "03. T Alb 2 buc XL + 2L + M",
+        "title": "04. T Split Alb M",
+        "hours": 0.67,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236085",
+        "orderLinks": [
+          {
+            "name": "#236085",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444511834436",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "05. T Alb 2 buc XL + 2L + M",
         "hours": 3.33,
         "tags": [
           "shopify"
@@ -198,26 +240,11 @@
             "cod": false
           }
         ]
-      },
-      {
-        "title": "04. T Tiv Offwhite Miau L",
-        "hours": 0.67,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236102",
-        "orderLinks": [
-          {
-            "name": "#236102",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11453542728004",
-            "cod": false
-          }
-        ]
       }
     ]
   },
   "flori": {
-    "hours": 12.67,
+    "hours": 13.17,
     "capacity": 7.2,
     "items": [
       {
@@ -244,13 +271,23 @@
         ]
       },
       {
-        "title": "02. T offwhite M",
-        "hours": 3.33,
+        "title": "02. W animal print S",
+        "hours": 2.5,
+        "tags": [
+          "wb",
+          "buffer"
+        ],
+        "orderName": null,
+        "orderLinks": []
+      },
+      {
+        "title": "03. T offwhite M",
+        "hours": 2,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236098, #236112, #236126, #236124",
+        "orderName": "#236098, #236124",
         "orderLinks": [
           {
             "name": "#236098",
@@ -258,33 +295,8 @@
             "cod": true
           },
           {
-            "name": "#236112",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11456589234500",
-            "cod": true
-          },
-          {
-            "name": "#236126",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11465097871684",
-            "cod": false
-          },
-          {
             "name": "#236124",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11463080116548",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. T Split Alb M",
-        "hours": 0.67,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236085",
-        "orderLinks": [
-          {
-            "name": "#236085",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444511834436",
             "cod": false
           }
         ]
@@ -621,16 +633,6 @@
       "name": "Blugi barbati negri dungi M",
       "orderName": null,
       "category": null,
-      "tags": [
-        "predicted",
-        "asana"
-      ]
-    },
-    {
-      "gid": "1219392011397009",
-      "name": "H layers M (carouri rosii)",
-      "orderName": null,
-      "category": "Hanorac bumbac",
       "tags": [
         "predicted",
         "asana"
