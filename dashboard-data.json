@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:40:05.188Z",
+  "generatedAt": "2026-12-19T11:03:40.772Z",
   "planDate": "2026-12-21",
   "unmatchedProducts": [
     "[#236094] MYSTUDIOS Black Oversized Tee",
@@ -9,6 +9,7 @@
     "[#236121] Complex Minds B/W Checkered Shirt",
     "[#236122] Après Ski Instructor Hoodie",
     "[#236123] MY Gloves",
+    "[#236126] MSPCT Patch Black Tee",
     "Aria Scarf Hoodie W"
   ],
   "predictionIdeas": [
@@ -134,7 +135,7 @@
     }
   ],
   "felicia": {
-    "hours": 12.17,
+    "hours": 7.5,
     "capacity": 7.2,
     "items": [
       {
@@ -148,27 +149,7 @@
         "orderLinks": []
       },
       {
-        "title": "02. H offwhite M + S",
-        "hours": 2,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236101, #236106",
-        "orderLinks": [
-          {
-            "name": "#236101",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11453439574340",
-            "cod": true
-          },
-          {
-            "name": "#236106",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454404002116",
-            "cod": true
-          }
-        ]
-      },
-      {
-        "title": "03. H negru XL",
+        "title": "02. H negru XL",
         "hours": 1,
         "tags": [
           "shopify"
@@ -179,91 +160,6 @@
             "name": "#236115",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11457796014404",
             "cod": true
-          }
-        ]
-      },
-      {
-        "title": "04. H Patch M + XL",
-        "hours": 6,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236094, #236107",
-        "orderLinks": [
-          {
-            "name": "#236094",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11450729464132",
-            "cod": false
-          },
-          {
-            "name": "#236107",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454492442948",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "05. T Split Alb M",
-        "hours": 0.67,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236085",
-        "orderLinks": [
-          {
-            "name": "#236085",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444511834436",
-            "cod": false
-          }
-        ]
-      }
-    ]
-  },
-  "flori": {
-    "hours": 7.33,
-    "capacity": 7.2,
-    "items": [
-      {
-        "title": "01. T Tiv Offwhite Miau L + M",
-        "hours": 1.33,
-        "tags": [
-          "leftover",
-          "asana",
-          "buffer",
-          "shopify"
-        ],
-        "orderName": "#236102",
-        "orderLinks": [
-          {
-            "name": "#236102",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11453542728004",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "02. T offwhite M",
-        "hours": 2.67,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236098, #236112, #236124",
-        "orderLinks": [
-          {
-            "name": "#236098",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11452842508612",
-            "cod": true
-          },
-          {
-            "name": "#236112",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11456589234500",
-            "cod": true
-          },
-          {
-            "name": "#236124",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11463080116548",
-            "cod": false
           }
         ]
       },
@@ -298,6 +194,116 @@
           {
             "name": "#236110",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11455746670916",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "04. T Tiv Offwhite Miau L",
+        "hours": 0.67,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236102",
+        "orderLinks": [
+          {
+            "name": "#236102",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11453542728004",
+            "cod": false
+          }
+        ]
+      }
+    ]
+  },
+  "flori": {
+    "hours": 12.67,
+    "capacity": 7.2,
+    "items": [
+      {
+        "title": "01. H offwhite 2M + S",
+        "hours": 2.67,
+        "tags": [
+          "leftover",
+          "asana",
+          "buffer",
+          "shopify"
+        ],
+        "orderName": "#236101, #236106",
+        "orderLinks": [
+          {
+            "name": "#236101",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11453439574340",
+            "cod": true
+          },
+          {
+            "name": "#236106",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454404002116",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "02. T offwhite M",
+        "hours": 3.33,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236098, #236112, #236126, #236124",
+        "orderLinks": [
+          {
+            "name": "#236098",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11452842508612",
+            "cod": true
+          },
+          {
+            "name": "#236112",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11456589234500",
+            "cod": true
+          },
+          {
+            "name": "#236126",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11465097871684",
+            "cod": false
+          },
+          {
+            "name": "#236124",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11463080116548",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. T Split Alb M",
+        "hours": 0.67,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236085",
+        "orderLinks": [
+          {
+            "name": "#236085",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444511834436",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "04. H Patch M + XL",
+        "hours": 6,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236094, #236107",
+        "orderLinks": [
+          {
+            "name": "#236094",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11450729464132",
+            "cod": false
+          },
+          {
+            "name": "#236107",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454492442948",
             "cod": false
           }
         ]
@@ -662,16 +668,6 @@
     {
       "gid": "1218481540198823",
       "name": "T alb XXL",
-      "orderName": null,
-      "category": "Tricou simplu",
-      "tags": [
-        "predicted",
-        "asana"
-      ]
-    },
-    {
-      "gid": "1218075096218267",
-      "name": "T negru L circus (printat)",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
