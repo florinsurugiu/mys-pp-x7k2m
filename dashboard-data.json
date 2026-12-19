@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-18T21:03:03.592Z",
-  "planDate": "2026-12-18",
+  "generatedAt": "2026-12-19T00:23:03.952Z",
+  "planDate": "2026-12-21",
   "unmatchedProducts": [
     "[#236094] MYSTUDIOS Black Oversized Tee",
     "[#236097] Complex Minds Brown Checkered Shirt",
@@ -9,7 +9,7 @@
     "[#236121] Complex Minds B/W Checkered Shirt",
     "[#236122] Après Ski Instructor Hoodie",
     "[#236123] MY Gloves",
-    "Oversized White T-Shirt With Lucky Fish Design"
+    "Aria Scarf Hoodie W"
   ],
   "predictionIdeas": [
     {
@@ -19,22 +19,6 @@
       "category": "Hanorac bumbac",
       "size": "M",
       "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/15616900333892",
-      "title": "Blue Stripes Oversized Shirt",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20260720_102604_1d3bcb28-8db3-428e-9aa0-82003a7c5247.jpg?v=1786555666",
-      "category": "Camasa Unisex",
-      "size": "L",
-      "hours": 1.5
-    },
-    {
-      "productId": "gid://shopify/Product/15446025503044",
-      "title": "Retro Pop Windbreaker",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_retro_windbreaker_M1.jpg?v=1769543665",
-      "category": "Windbreaker",
-      "size": "M",
-      "hours": 2.5
     },
     {
       "productId": "gid://shopify/Product/15417811403076",
@@ -59,22 +43,6 @@
       "category": "Tricou simplu",
       "size": "XS",
       "hours": 0.6667
-    },
-    {
-      "productId": "gid://shopify/Product/15417841549636",
-      "title": "Reversed Club Shirt",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated561.jpg?v=1766696856",
-      "category": "Camasa Unisex",
-      "size": "XXL",
-      "hours": 1.5
-    },
-    {
-      "productId": "gid://shopify/Product/15417811403076",
-      "title": "3-in-1 Layered Hoodie V2",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated547.jpg?v=1766695445",
-      "category": "Hanorac bumbac",
-      "size": "XXL",
-      "hours": 1
     },
     {
       "productId": "gid://shopify/Product/7839115542765",
@@ -128,6 +96,38 @@
       "productId": "gid://shopify/Product/9436034531652",
       "title": "Oversized Black T-shirt Custom Reality",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/oversized-black-t-shirt-custom-reality-850672_eeeb3105-c976-4ade-b5d0-b4a8f3f9cf94.jpg?v=1770118119",
+      "category": "Tricou simplu",
+      "size": "M",
+      "hours": 0.6667
+    },
+    {
+      "productId": "gid://shopify/Product/15446025503044",
+      "title": "Retro Pop Windbreaker",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_retro_windbreaker_M1.jpg?v=1769543665",
+      "category": "Windbreaker",
+      "size": "M",
+      "hours": 2.5
+    },
+    {
+      "productId": "gid://shopify/Product/14996604289348",
+      "title": "Complex Minds Checkered Shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20260826_204524_0c3a6aa4-e4ff-44e6-84a1-515fc09722cf.jpg?v=1787777353",
+      "category": "Camasa Unisex",
+      "size": "S",
+      "hours": 1.5
+    },
+    {
+      "productId": "gid://shopify/Product/15419153842500",
+      "title": "Offset Black Sweatpants",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dept-black-hoodie-women_editorial-copenhaga-cafea_f619c551-340e-4ce6-92e3-88954533bd63.jpg?v=1794614547",
+      "category": "Pantalon drept",
+      "size": "S",
+      "hours": 2
+    },
+    {
+      "productId": "gid://shopify/Product/15170710733124",
+      "title": "Pop Cola Vandal Muse Black Oversized T-shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated716.jpg?v=1766869706",
       "category": "Tricou simplu",
       "size": "M",
       "hours": 0.6667
@@ -513,17 +513,22 @@
       ]
     },
     {
-      "name": "W Statue L",
-      "orderName": "#236104",
+      "name": "W Statue 2L",
+      "orderName": "#236104, #236125",
       "orderLinks": [
         {
           "name": "#236104",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454076256580",
           "cod": false
+        },
+        {
+          "name": "#236125",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11464413479236",
+          "cod": false
         }
       ],
       "category": "Windbreaker",
-      "hours": 2.5,
+      "hours": 5,
       "leftover": false,
       "tags": [
         "shopify"
