@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T13:10:36.985Z",
+  "generatedAt": "2026-12-20T17:50:07.170Z",
   "planDate": "2026-12-21",
   "unmatchedProducts": [
     "[#236094] MYSTUDIOS Black Oversized Tee",
@@ -10,17 +10,12 @@
     "[#236122] Après Ski Instructor Hoodie",
     "[#236123] MY Gloves",
     "[#236126] MSPCT Patch Black Tee",
-    "[#236127] Raw Check Double Sleeve Overshirt"
+    "[#236127] Raw Check Double Sleeve Overshirt",
+    "[#236132] Après Ski Instructor Hoodie",
+    "[#236132] Après Ski Instructor Hoodie",
+    "[#236132] Archive Pieces Longsleeve"
   ],
   "predictionIdeas": [
-    {
-      "productId": "gid://shopify/Product/15419494531396",
-      "title": "Aria Scarf Hoodie",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated784.jpg?v=1766876426",
-      "category": "Hanorac bumbac",
-      "size": "M",
-      "hours": 1
-    },
     {
       "productId": "gid://shopify/Product/15417811403076",
       "title": "3-in-1 Layered Hoodie V2",
@@ -132,6 +127,14 @@
       "category": "Pantalon drept",
       "size": "M",
       "hours": 2
+    },
+    {
+      "productId": "gid://shopify/Product/15440579035460",
+      "title": "DEPT. BLACK HOODIE",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dept-black-hoodie-women_editorial-copenhaga-cafea.jpg?v=1794614536",
+      "category": "Hanorac bumbac",
+      "size": "M",
+      "hours": 1
     }
   ],
   "felicia": {
@@ -658,6 +661,40 @@
       ],
       "category": "Pantalon drept",
       "hours": 2,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "H Aria XS",
+      "orderName": "#236130",
+      "orderLinks": [
+        {
+          "name": "#236130",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468142379332",
+          "cod": false
+        }
+      ],
+      "category": "Hanorac bumbac",
+      "hours": 1,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "H Layers V2 XL",
+      "orderName": "#236131",
+      "orderLinks": [
+        {
+          "name": "#236131",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468555157828",
+          "cod": false
+        }
+      ],
+      "category": "Hanorac bumbac",
+      "hours": 1,
       "leftover": false,
       "tags": [
         "shopify"
