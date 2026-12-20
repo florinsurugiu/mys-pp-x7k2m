@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T17:50:07.170Z",
+  "generatedAt": "2026-12-20T21:26:37.383Z",
   "planDate": "2026-12-21",
   "unmatchedProducts": [
     "[#236094] MYSTUDIOS Black Oversized Tee",
@@ -16,14 +16,6 @@
     "[#236132] Archive Pieces Longsleeve"
   ],
   "predictionIdeas": [
-    {
-      "productId": "gid://shopify/Product/15417811403076",
-      "title": "3-in-1 Layered Hoodie V2",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated547.jpg?v=1766695445",
-      "category": "Hanorac bumbac",
-      "size": "S",
-      "hours": 1
-    },
     {
       "productId": "gid://shopify/Product/15417912623428",
       "title": "Overthink Club Brown T-Shirt",
@@ -135,10 +127,18 @@
       "category": "Hanorac bumbac",
       "size": "M",
       "hours": 1
+    },
+    {
+      "productId": "gid://shopify/Product/15172823646532",
+      "title": "Pop Cola Vandal White T-shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated703.jpg?v=1766861783",
+      "category": "Tricou simplu",
+      "size": "M",
+      "hours": 0.6667
     }
   ],
   "felicia": {
-    "hours": 12.5,
+    "hours": 9.17,
     "capacity": 7.2,
     "items": [
       {
@@ -152,19 +152,14 @@
         "orderLinks": []
       },
       {
-        "title": "02. T negru L",
-        "hours": 1.33,
+        "title": "02. T negru L circus (printat)",
+        "hours": 0.67,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236112, #236126",
+        "orderName": "#236126",
         "orderLinks": [
-          {
-            "name": "#236112",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11456589234500",
-            "cod": true
-          },
           {
             "name": "#236126",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11465097871684",
@@ -193,44 +188,44 @@
         ]
       },
       {
-        "title": "04. T Split Alb M",
-        "hours": 0.67,
+        "title": "04. H Layers V2 XL + S",
+        "hours": 2,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236085",
+        "orderName": "#236131, #236133",
         "orderLinks": [
           {
-            "name": "#236085",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11444511834436",
+            "name": "#236131",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468555157828",
             "cod": false
+          },
+          {
+            "name": "#236133",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
+            "cod": true
           }
         ]
       },
       {
-        "title": "05. H Patch M + XL",
-        "hours": 6,
+        "title": "05. P Drept negru femei MG S",
+        "hours": 2,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236094, #236107",
+        "orderName": "#236133",
         "orderLinks": [
           {
-            "name": "#236094",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11450729464132",
-            "cod": false
-          },
-          {
-            "name": "#236107",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454492442948",
-            "cod": false
+            "name": "#236133",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
+            "cod": true
           }
         ]
       }
     ]
   },
   "flori": {
-    "hours": 9.5,
+    "hours": 11.33,
     "capacity": 7.2,
     "items": [
       {
@@ -260,12 +255,12 @@
       },
       {
         "title": "02. T offwhite M",
-        "hours": 2,
+        "hours": 2.67,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236098, #236124",
+        "orderName": "#236098, #236124, #236112",
         "orderLinks": [
           {
             "name": "#236098",
@@ -276,6 +271,11 @@
             "name": "#236124",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11463080116548",
             "cod": false
+          },
+          {
+            "name": "#236112",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11456589234500",
+            "cod": true
           }
         ]
       },
@@ -310,37 +310,27 @@
         ]
       },
       {
-        "title": "05. T Alb 2 buc XL + 2L + M",
-        "hours": 3.33,
+        "title": "05. Double Sleeve Negru MG Vitamin XL + M + S",
+        "hours": 4.5,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236091, #236102, #236107, #236108, #236110",
+        "orderName": "#236119, #236121, #236133",
         "orderLinks": [
           {
-            "name": "#236091",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11447708057924",
+            "name": "#236119",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11461337350468",
             "cod": false
           },
           {
-            "name": "#236102",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11453542728004",
+            "name": "#236121",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11462102122820",
             "cod": false
           },
           {
-            "name": "#236107",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454492442948",
-            "cod": false
-          },
-          {
-            "name": "#236108",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11454997037380",
-            "cod": false
-          },
-          {
-            "name": "#236110",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11455746670916",
-            "cod": false
+            "name": "#236133",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
+            "cod": true
           }
         ]
       }
@@ -473,6 +463,72 @@
       ],
       "category": "Hanorac bumbac",
       "hours": 1,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "Double Sleeve Negru MG Vitamin XL + M + S",
+      "orderName": "#236119, #236121, #236133",
+      "orderLinks": [
+        {
+          "name": "#236119",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11461337350468",
+          "cod": false
+        },
+        {
+          "name": "#236121",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11462102122820",
+          "cod": false
+        },
+        {
+          "name": "#236133",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
+          "cod": true
+        }
+      ],
+      "category": "Double sleeve",
+      "hours": 4.5,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "H Layers V2 XL + S",
+      "orderName": "#236131, #236133",
+      "orderLinks": [
+        {
+          "name": "#236131",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468555157828",
+          "cod": false
+        },
+        {
+          "name": "#236133",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
+          "cod": true
+        }
+      ],
+      "category": "Hanorac bumbac",
+      "hours": 2,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "P Drept negru femei MG S",
+      "orderName": "#236133",
+      "orderLinks": [
+        {
+          "name": "#236133",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
+          "cod": true
+        }
+      ],
+      "category": "Pantalon drept",
+      "hours": 2,
       "leftover": false,
       "tags": [
         "shopify"
@@ -628,28 +684,6 @@
       ]
     },
     {
-      "name": "Double Sleeve Negru MG Vitamin XL + M",
-      "orderName": "#236119, #236121",
-      "orderLinks": [
-        {
-          "name": "#236119",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11461337350468",
-          "cod": false
-        },
-        {
-          "name": "#236121",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11462102122820",
-          "cod": false
-        }
-      ],
-      "category": "Double sleeve",
-      "hours": 3,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
       "name": "P Drept MG M",
       "orderName": "#236121",
       "orderLinks": [
@@ -673,23 +707,6 @@
         {
           "name": "#236130",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468142379332",
-          "cod": false
-        }
-      ],
-      "category": "Hanorac bumbac",
-      "hours": 1,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "H Layers V2 XL",
-      "orderName": "#236131",
-      "orderLinks": [
-        {
-          "name": "#236131",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468555157828",
           "cod": false
         }
       ],
