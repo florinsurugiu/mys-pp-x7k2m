@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T10:52:10.893Z",
+  "generatedAt": "2026-12-22T17:56:01.217Z",
   "planDate": "2026-12-22",
   "unmatchedProducts": [
     "[#236097] Complex Minds Brown Checkered Shirt",
@@ -8,7 +8,9 @@
     "[#236132] Après Ski Instructor Hoodie",
     "[#236132] Archive Pieces Longsleeve",
     "[#236135] Fragmented Sleeves Shirt Cream",
-    "[#236135] Fragmented Sleeves Shirt B/W"
+    "[#236135] Fragmented Sleeves Shirt B/W",
+    "[#236143] Côte Bleue Short Sleeve Shirt",
+    "[#236144] Complex Minds B/W Checkered Shirt"
   ],
   "predictionIdeas": [
     {
@@ -133,7 +135,7 @@
     }
   ],
   "felicia": {
-    "hours": 8.5,
+    "hours": 8.67,
     "capacity": 7.2,
     "items": [
       {
@@ -147,7 +149,23 @@
         "orderLinks": []
       },
       {
-        "title": "02. Bluza Rupta M",
+        "title": "02. T negru S",
+        "hours": 0.67,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236126",
+        "orderLinks": [
+          {
+            "name": "#236126",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11465097871684",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. Bluza Rupta M",
         "hours": 1.5,
         "tags": [
           "wb"
@@ -162,7 +180,7 @@
         ]
       },
       {
-        "title": "03. P Drept negru femei MG S",
+        "title": "04. P Drept negru femei MG S",
         "hours": 2,
         "tags": [
           "shopify"
@@ -177,7 +195,7 @@
         ]
       },
       {
-        "title": "04. Double Sleeve Negru MG Vitamin S",
+        "title": "05. Double Sleeve Negru MG Vitamin S",
         "hours": 1.5,
         "tags": [
           "shopify"
@@ -192,16 +210,16 @@
         ]
       },
       {
-        "title": "05. H Aria XS",
-        "hours": 1,
+        "title": "06. Top struna negru S",
+        "hours": 0.5,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236130",
+        "orderName": "ds-aycz-554-416833325",
         "orderLinks": [
           {
-            "name": "#236130",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468142379332",
+            "name": "ds-aycz-554-416833325",
+            "url": null,
             "cod": false
           }
         ]
@@ -209,7 +227,7 @@
     ]
   },
   "flori": {
-    "hours": 8.25,
+    "hours": 8.58,
     "capacity": 7.2,
     "items": [
       {
@@ -253,19 +271,14 @@
         ]
       },
       {
-        "title": "03. T negru S",
-        "hours": 1.33,
+        "title": "03. T negru L",
+        "hours": 0.67,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236126, #236138",
+        "orderName": "#236138",
         "orderLinks": [
-          {
-            "name": "#236126",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11465097871684",
-            "cod": false
-          },
           {
             "name": "#236138",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
@@ -289,7 +302,22 @@
         ]
       },
       {
-        "title": "05. C Gradient Rosu L",
+        "title": "05. H Aria XS",
+        "hours": 1,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236130",
+        "orderLinks": [
+          {
+            "name": "#236130",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468142379332",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "06. C Gradient Rosu L",
         "hours": 1.42,
         "tags": [
           "shopify"
@@ -304,7 +332,7 @@
         ]
       },
       {
-        "title": "06. C Blue L",
+        "title": "07. C Blue L",
         "hours": 1.5,
         "tags": [
           "shopify"
@@ -319,7 +347,7 @@
         ]
       },
       {
-        "title": "07. T Split Alb XL",
+        "title": "08. T Split Alb XL",
         "hours": 0.67,
         "tags": [
           "shopify"
@@ -491,6 +519,23 @@
       ],
       "category": "Tricou simplu",
       "hours": 0.6667,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "Top struna negru S",
+      "orderName": "ds-aycz-554-416833325",
+      "orderLinks": [
+        {
+          "name": "ds-aycz-554-416833325",
+          "url": null,
+          "cod": false
+        }
+      ],
+      "category": "Top Spirit",
+      "hours": 0.5,
       "leftover": false,
       "tags": [
         "shopify"
