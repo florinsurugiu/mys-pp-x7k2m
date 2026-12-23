@@ -1,18 +1,24 @@
 {
-  "generatedAt": "2026-12-23T03:15:19.646Z",
+  "generatedAt": "2026-12-23T10:24:50.346Z",
   "planDate": "2026-12-23",
   "unmatchedProducts": [
     "[#236097] Complex Minds Brown Checkered Shirt",
-    "[#236126] MSPCT Patch Black Tee",
     "[#236132] Après Ski Instructor Hoodie",
     "[#236132] Après Ski Instructor Hoodie",
     "[#236132] Archive Pieces Longsleeve",
     "[#236135] Fragmented Sleeves Shirt Cream",
     "[#236135] Fragmented Sleeves Shirt B/W",
-    "[#236143] Côte Bleue Short Sleeve Shirt",
     "[#236144] Complex Minds B/W Checkered Shirt"
   ],
   "predictionIdeas": [
+    {
+      "productId": "gid://shopify/Product/15419494531396",
+      "title": "Aria Scarf Hoodie",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated784.jpg?v=1766876426",
+      "category": "Hanorac bumbac",
+      "size": "M",
+      "hours": 1
+    },
     {
       "productId": "gid://shopify/Product/15417916752196",
       "title": "MG Black Straight Sweatpants",
@@ -20,6 +26,14 @@
       "category": "Pantalon drept",
       "size": "M",
       "hours": 2
+    },
+    {
+      "productId": "gid://shopify/Product/15417796133188",
+      "title": "3-in-1 Layered Hoodie V2",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated538.jpg?v=1766694549",
+      "category": "Hanorac bumbac",
+      "size": "M",
+      "hours": 1
     },
     {
       "productId": "gid://shopify/Product/15408429302084",
@@ -116,26 +130,10 @@
       "category": "Windbreaker",
       "size": "S",
       "hours": 2.5
-    },
-    {
-      "productId": "gid://shopify/Product/15440579035460",
-      "title": "DEPT. BLACK HOODIE",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/dept-black-hoodie-women_editorial-copenhaga-cafea.jpg?v=1794614536",
-      "category": "Hanorac bumbac",
-      "size": "M",
-      "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/15172823646532",
-      "title": "Pop Cola Vandal White T-shirt",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated703.jpg?v=1766861783",
-      "category": "Tricou simplu",
-      "size": "M",
-      "hours": 0.6667
     }
   ],
   "felicia": {
-    "hours": 8.5,
+    "hours": 7.5,
     "capacity": 7.2,
     "items": [
       {
@@ -149,23 +147,7 @@
         "orderLinks": []
       },
       {
-        "title": "02. H layers M (carouri rosii)",
-        "hours": 1,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236131",
-        "orderLinks": [
-          {
-            "name": "#236131",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468555157828",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. P Drept negru femei MG S",
+        "title": "02. P Drept negru femei MG S",
         "hours": 2,
         "tags": [
           "shopify"
@@ -180,7 +162,7 @@
         ]
       },
       {
-        "title": "04. Double Sleeve Negru MG Vitamin S + M",
+        "title": "03. Double Sleeve Negru MG Vitamin S + M",
         "hours": 3,
         "tags": [
           "shopify"
@@ -202,7 +184,7 @@
     ]
   },
   "flori": {
-    "hours": 8.75,
+    "hours": 8.08,
     "capacity": 7.2,
     "items": [
       {
@@ -215,19 +197,30 @@
         ]
       },
       {
-        "title": "01. T negru S",
-        "hours": 1.33,
+        "title": "01. H layers M (carouri rosii)",
+        "hours": 1,
         "tags": [
           "shopify",
           "buffer"
         ],
-        "orderName": "#236126, #236138",
+        "orderName": "#236133",
         "orderLinks": [
           {
-            "name": "#236126",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11465097871684",
-            "cod": false
-          },
+            "name": "#236133",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "02. T negru S",
+        "hours": 0.67,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236138",
+        "orderLinks": [
           {
             "name": "#236138",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
@@ -236,7 +229,7 @@
         ]
       },
       {
-        "title": "02. Bluza Rupta M",
+        "title": "03. Bluza Rupta M",
         "hours": 1.5,
         "tags": [
           "wb"
@@ -247,21 +240,6 @@
             "name": "WB#3601554",
             "url": null,
             "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. H Layers V2 S",
-        "hours": 1,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236133",
-        "orderLinks": [
-          {
-            "name": "#236133",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
-            "cod": true
           }
         ]
       },
@@ -421,23 +399,6 @@
       ]
     },
     {
-      "name": "H Layers V2 S",
-      "orderName": "#236133",
-      "orderLinks": [
-        {
-          "name": "#236133",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
-          "cod": true
-        }
-      ],
-      "category": "Hanorac bumbac",
-      "hours": 1,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
       "name": "Double Sleeve Negru MG Vitamin S + M",
       "orderName": "#236133, #236145",
       "orderLinks": [
@@ -488,40 +449,6 @@
       ],
       "category": "Tricou simplu",
       "hours": 0.6667,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "Top struna negru S",
-      "orderName": "ds-aycz-554-416833325",
-      "orderLinks": [
-        {
-          "name": "ds-aycz-554-416833325",
-          "url": null,
-          "cod": false
-        }
-      ],
-      "category": "Top Spirit",
-      "hours": 0.5,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "H Aria XS",
-      "orderName": "#236130",
-      "orderLinks": [
-        {
-          "name": "#236130",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11468142379332",
-          "cod": false
-        }
-      ],
-      "category": "Hanorac bumbac",
-      "hours": 1,
       "leftover": false,
       "tags": [
         "shopify"
@@ -640,6 +567,16 @@
     {
       "gid": "1219541318459146",
       "name": "T porto S",
+      "orderName": null,
+      "category": "Tricou simplu",
+      "tags": [
+        "predicted",
+        "asana"
+      ]
+    },
+    {
+      "gid": "1219066658821320",
+      "name": "T negru L",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
