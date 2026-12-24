@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:43:33.246Z",
+  "generatedAt": "2026-12-24T09:29:31.818Z",
   "planDate": "2026-12-24",
   "unmatchedProducts": [
     "[#236132] Après Ski Instructor Hoodie",
@@ -134,7 +134,7 @@
     }
   ],
   "felicia": {
-    "hours": 7.33,
+    "hours": 8.42,
     "capacity": 7.2,
     "items": [
       {
@@ -148,22 +148,18 @@
         "orderLinks": []
       },
       {
-        "title": "02. T Alb L + M",
-        "hours": 1.33,
+        "title": "02. H layers M (carouri rosii)",
+        "hours": 1,
         "tags": [
-          "shopify"
+          "shopify",
+          "buffer"
         ],
-        "orderName": "#236139, ds-ayro-594-416946586",
+        "orderName": "#236133",
         "orderLinks": [
           {
-            "name": "#236139",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471618277700",
+            "name": "#236133",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
             "cod": true
-          },
-          {
-            "name": "ds-ayro-594-416946586",
-            "url": null,
-            "cod": false
           }
         ]
       },
@@ -196,11 +192,26 @@
             "cod": true
           }
         ]
+      },
+      {
+        "title": "05. C Gradient Rosu L",
+        "hours": 1.42,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236135",
+        "orderLinks": [
+          {
+            "name": "#236135",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
+            "cod": false
+          }
+        ]
       }
     ]
   },
   "flori": {
-    "hours": 7.42,
+    "hours": 8.17,
     "capacity": 7.2,
     "items": [
       {
@@ -213,23 +224,7 @@
         ]
       },
       {
-        "title": "01. H layers M (carouri rosii)",
-        "hours": 1,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236133",
-        "orderLinks": [
-          {
-            "name": "#236133",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
-            "cod": true
-          }
-        ]
-      },
-      {
-        "title": "02. T negru S",
+        "title": "01. T negru S",
         "hours": 0.67,
         "tags": [
           "shopify",
@@ -245,7 +240,7 @@
         ]
       },
       {
-        "title": "03. Bluza Rupta M",
+        "title": "02. Bluza Rupta M",
         "hours": 1.5,
         "tags": [
           "wb"
@@ -260,22 +255,22 @@
         ]
       },
       {
-        "title": "04. C Gradient Rosu L",
-        "hours": 1.42,
+        "title": "03. T Alb L",
+        "hours": 0.67,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236135",
+        "orderName": "#236139",
         "orderLinks": [
           {
-            "name": "#236135",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
-            "cod": false
+            "name": "#236139",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471618277700",
+            "cod": true
           }
         ]
       },
       {
-        "title": "05. C Blue L",
+        "title": "04. C Blue L",
         "hours": 1.5,
         "tags": [
           "shopify"
@@ -290,7 +285,7 @@
         ]
       },
       {
-        "title": "06. T Split Alb XL",
+        "title": "05. T Split Alb XL",
         "hours": 0.67,
         "tags": [
           "shopify"
@@ -300,6 +295,21 @@
           {
             "name": "#236138",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "06. W 3rd eye XL",
+        "hours": 2.5,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236146",
+        "orderLinks": [
+          {
+            "name": "#236146",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
             "cod": false
           }
         ]
@@ -434,22 +444,17 @@
       ]
     },
     {
-      "name": "T Alb L + M",
-      "orderName": "#236139, ds-ayro-594-416946586",
+      "name": "T Alb L",
+      "orderName": "#236139",
       "orderLinks": [
         {
           "name": "#236139",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471618277700",
           "cod": true
-        },
-        {
-          "name": "ds-ayro-594-416946586",
-          "url": null,
-          "cod": false
         }
       ],
       "category": "Tricou simplu",
-      "hours": 1.3334,
+      "hours": 0.6667,
       "leftover": false,
       "tags": [
         "shopify"
