@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T08:53:21.257Z",
+  "generatedAt": "2026-12-25T16:27:02.430Z",
   "planDate": "2026-12-25",
   "unmatchedProducts": [
     "[#236132] Après Ski Instructor Hoodie",
@@ -11,7 +11,9 @@
     "[#236150] MSPCT Patch Black Tee",
     "[#236150] Dystopia Black Oversized Sweater",
     "[#236151] Complex Minds B/W Hooded Zip Jacket",
-    "[#236152] Dystopia Black Oversized Sweater"
+    "[#236152] Dystopia Black Oversized Sweater",
+    "[ds-ayro-594-417078829] Interchangable Patches Off-White Hoodie",
+    "[#236157] Côte Bleue Short Sleeve Shirt"
   ],
   "predictionIdeas": [
     {
@@ -39,14 +41,6 @@
       "hours": 1.5
     },
     {
-      "productId": "gid://shopify/Product/15417796133188",
-      "title": "3-in-1 Layered Hoodie V2",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated538.jpg?v=1766694549",
-      "category": "Hanorac bumbac",
-      "size": "M",
-      "hours": 1
-    },
-    {
       "productId": "gid://shopify/Product/15408429302084",
       "title": "DEPT. OFF-WHITE HOODIE",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated051.jpg?v=1766195246",
@@ -61,14 +55,6 @@
       "category": "Hanorac bumbac",
       "size": "L",
       "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/7843686711533",
-      "title": "Statue DOER  Windbreaker",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_statue.jpg?v=1769644045",
-      "category": "Windbreaker",
-      "size": "L",
-      "hours": 2.5
     },
     {
       "productId": "gid://shopify/Product/15614810030404",
@@ -93,14 +79,6 @@
       "category": "Tricou simplu",
       "size": "XS",
       "hours": 0.6667
-    },
-    {
-      "productId": "gid://shopify/Product/7837822812397",
-      "title": "Beige  Windbreaker",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_beige_w4.jpg?v=1769815816",
-      "category": "Windbreaker",
-      "size": "M",
-      "hours": 2.5
     },
     {
       "productId": "gid://shopify/Product/15440579035460",
@@ -133,10 +111,34 @@
       "category": "Tricou raiat",
       "size": "S",
       "hours": 1
+    },
+    {
+      "productId": "gid://shopify/Product/15414088433988",
+      "title": "Untitled Dual Layered Sweater",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated257.jpg?v=1766355877",
+      "category": "Hanorac bumbac",
+      "size": "M",
+      "hours": 1
+    },
+    {
+      "productId": "gid://shopify/Product/15056634904900",
+      "title": "Miau Miau Oversized Ivory T-shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated203.jpg?v=1766270039",
+      "category": "Tricou simplu",
+      "size": "S",
+      "hours": 0.6667
+    },
+    {
+      "productId": "gid://shopify/Product/15417782665540",
+      "title": "Complex Minds Shirt V2",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/Complex-Minds-Checkered-V2_1.jpg?v=1769432262",
+      "category": "Camasa Unisex",
+      "size": "XXL",
+      "hours": 1.5
     }
   ],
   "felicia": {
-    "hours": 8.42,
+    "hours": 7.42,
     "capacity": 7.2,
     "items": [
       {
@@ -150,23 +152,7 @@
         "orderLinks": []
       },
       {
-        "title": "02. H layers M (carouri rosii)",
-        "hours": 1,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236133",
-        "orderLinks": [
-          {
-            "name": "#236133",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
-            "cod": true
-          }
-        ]
-      },
-      {
-        "title": "03. P Drept negru femei MG S",
+        "title": "02. P Drept negru femei MG S",
         "hours": 2,
         "tags": [
           "shopify"
@@ -181,7 +167,7 @@
         ]
       },
       {
-        "title": "04. Double Sleeve Negru MG Vitamin S",
+        "title": "03. Double Sleeve Negru MG Vitamin S",
         "hours": 1.5,
         "tags": [
           "shopify"
@@ -196,7 +182,7 @@
         ]
       },
       {
-        "title": "05. C Gradient Rosu L",
+        "title": "04. C Gradient Rosu L",
         "hours": 1.42,
         "tags": [
           "shopify"
@@ -213,7 +199,7 @@
     ]
   },
   "flori": {
-    "hours": 8.17,
+    "hours": 12,
     "capacity": 7.2,
     "items": [
       {
@@ -226,7 +212,38 @@
         ]
       },
       {
-        "title": "01. T negru S",
+        "title": "01. H layers M (carouri rosii)",
+        "hours": 1,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236133",
+        "orderLinks": [
+          {
+            "name": "#236133",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11469165134148",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "02. H Layers V2 S",
+        "hours": 1,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "ds-ayro-594-417078829",
+        "orderLinks": [
+          {
+            "name": "ds-ayro-594-417078829",
+            "url": null,
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. T negru S",
         "hours": 0.67,
         "tags": [
           "shopify",
@@ -242,7 +259,7 @@
         ]
       },
       {
-        "title": "02. Bluza Rupta M",
+        "title": "04. Bluza Rupta M",
         "hours": 1.5,
         "tags": [
           "wb"
@@ -257,7 +274,7 @@
         ]
       },
       {
-        "title": "03. T Alb L",
+        "title": "05. T Alb L",
         "hours": 0.67,
         "tags": [
           "shopify"
@@ -272,7 +289,27 @@
         ]
       },
       {
-        "title": "04. C Blue L",
+        "title": "06. W Statue XL + L",
+        "hours": 5,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236146, #236153",
+        "orderLinks": [
+          {
+            "name": "#236146",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
+            "cod": false
+          },
+          {
+            "name": "#236153",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11478361538884",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "07. C Blue L",
         "hours": 1.5,
         "tags": [
           "shopify"
@@ -282,36 +319,6 @@
           {
             "name": "#236135",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "05. T Split Alb XL",
-        "hours": 0.67,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236138",
-        "orderLinks": [
-          {
-            "name": "#236138",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "06. W 3rd eye XL",
-        "hours": 2.5,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236146",
-        "orderLinks": [
-          {
-            "name": "#236146",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
             "cod": false
           }
         ]
@@ -463,6 +470,45 @@
       ]
     },
     {
+      "name": "W Statue XL + L",
+      "orderName": "#236146, #236153",
+      "orderLinks": [
+        {
+          "name": "#236146",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
+          "cod": false
+        },
+        {
+          "name": "#236153",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11478361538884",
+          "cod": true
+        }
+      ],
+      "category": "Windbreaker",
+      "hours": 5,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "H Layers V2 S",
+      "orderName": "ds-ayro-594-417078829",
+      "orderLinks": [
+        {
+          "name": "ds-ayro-594-417078829",
+          "url": null,
+          "cod": false
+        }
+      ],
+      "category": "Hanorac bumbac",
+      "hours": 1,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
       "name": "C Blue L",
       "orderName": "#236135",
       "orderLinks": [
@@ -548,23 +594,6 @@
       ]
     },
     {
-      "name": "W Statue XL",
-      "orderName": "#236146",
-      "orderLinks": [
-        {
-          "name": "#236146",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
-          "cod": false
-        }
-      ],
-      "category": "Windbreaker",
-      "hours": 2.5,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
       "name": "T Negru XS",
       "orderName": "#236149",
       "orderLinks": [
@@ -576,6 +605,40 @@
       ],
       "category": "Tricou fundite negre",
       "hours": 2,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "W Indian M",
+      "orderName": "#236155",
+      "orderLinks": [
+        {
+          "name": "#236155",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11478435463492",
+          "cod": false
+        }
+      ],
+      "category": "Windbreaker",
+      "hours": 2.5,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "T Mov S",
+      "orderName": "#236156",
+      "orderLinks": [
+        {
+          "name": "#236156",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11478564831556",
+          "cod": false
+        }
+      ],
+      "category": "Tricou raiat",
+      "hours": 1,
       "leftover": false,
       "tags": [
         "shopify"
