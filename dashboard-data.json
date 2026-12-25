@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:27:02.430Z",
+  "generatedAt": "2026-12-25T21:30:42.432Z",
   "planDate": "2026-12-25",
   "unmatchedProducts": [
     "[#236132] Après Ski Instructor Hoodie",
@@ -13,7 +13,9 @@
     "[#236151] Complex Minds B/W Hooded Zip Jacket",
     "[#236152] Dystopia Black Oversized Sweater",
     "[ds-ayro-594-417078829] Interchangable Patches Off-White Hoodie",
-    "[#236157] Côte Bleue Short Sleeve Shirt"
+    "[#236157] Côte Bleue Short Sleeve Shirt",
+    "[#236159] Fragmented Sleeves Shirt Cream",
+    "[#236160] Spirit Grey Oversized T-Shirt"
   ],
   "predictionIdeas": [
     {
@@ -46,14 +48,6 @@
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated051.jpg?v=1766195246",
       "category": "Hanorac bumbac",
       "size": "S",
-      "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/9657637437764",
-      "title": "Vintage Puff Print Oversized Hoodie",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/vintage-puff-print-oversized-hoodie_01_him-front.jpg?v=1792831305",
-      "category": "Hanorac bumbac",
-      "size": "L",
       "hours": 1
     },
     {
@@ -135,10 +129,18 @@
       "category": "Camasa Unisex",
       "size": "XXL",
       "hours": 1.5
+    },
+    {
+      "productId": "gid://shopify/Product/15412296745284",
+      "title": "Offset Black Sweatpants",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated844.jpg?v=1767037504",
+      "category": "Pantalon drept",
+      "size": "L",
+      "hours": 2
     }
   ],
   "felicia": {
-    "hours": 7.42,
+    "hours": 7.5,
     "capacity": 7.2,
     "items": [
       {
@@ -182,8 +184,8 @@
         ]
       },
       {
-        "title": "04. C Gradient Rosu L",
-        "hours": 1.42,
+        "title": "04. C Blue L",
+        "hours": 1.5,
         "tags": [
           "shopify"
         ],
@@ -199,7 +201,7 @@
     ]
   },
   "flori": {
-    "hours": 12,
+    "hours": 13,
     "capacity": 7.2,
     "items": [
       {
@@ -274,27 +276,12 @@
         ]
       },
       {
-        "title": "05. T Alb L",
-        "hours": 0.67,
+        "title": "05. W Statue 2 buc XL + L",
+        "hours": 7.5,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236139",
-        "orderLinks": [
-          {
-            "name": "#236139",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471618277700",
-            "cod": true
-          }
-        ]
-      },
-      {
-        "title": "06. W Statue XL + L",
-        "hours": 5,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236146, #236153",
+        "orderName": "#236146, #236153, ds-aycz-554-417131264",
         "orderLinks": [
           {
             "name": "#236146",
@@ -305,21 +292,26 @@
             "name": "#236153",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11478361538884",
             "cod": true
+          },
+          {
+            "name": "ds-aycz-554-417131264",
+            "url": null,
+            "cod": false
           }
         ]
       },
       {
-        "title": "07. C Blue L",
-        "hours": 1.5,
+        "title": "06. T Alb L",
+        "hours": 0.67,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236135",
+        "orderName": "#236139",
         "orderLinks": [
           {
-            "name": "#236135",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
-            "cod": false
+            "name": "#236139",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471618277700",
+            "cod": true
           }
         ]
       }
@@ -470,8 +462,8 @@
       ]
     },
     {
-      "name": "W Statue XL + L",
-      "orderName": "#236146, #236153",
+      "name": "W Statue 2 buc XL + L",
+      "orderName": "#236146, #236153, ds-aycz-554-417131264",
       "orderLinks": [
         {
           "name": "#236146",
@@ -482,10 +474,15 @@
           "name": "#236153",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11478361538884",
           "cod": true
+        },
+        {
+          "name": "ds-aycz-554-417131264",
+          "url": null,
+          "cod": false
         }
       ],
       "category": "Windbreaker",
-      "hours": 5,
+      "hours": 7.5,
       "leftover": false,
       "tags": [
         "shopify"
@@ -638,6 +635,23 @@
         }
       ],
       "category": "Tricou raiat",
+      "hours": 1,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "H vintage XL",
+      "orderName": "#236160",
+      "orderLinks": [
+        {
+          "name": "#236160",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11479420305732",
+          "cod": false
+        }
+      ],
+      "category": "Hanorac bumbac",
       "hours": 1,
       "leftover": false,
       "tags": [
