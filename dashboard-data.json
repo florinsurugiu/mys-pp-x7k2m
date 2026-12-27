@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:31:32.575Z",
+  "generatedAt": "2026-12-27T20:57:46.849Z",
   "planDate": "2026-12-28",
   "unmatchedProducts": [
     "[#236132] Après Ski Instructor Hoodie",
@@ -205,7 +205,7 @@
     ]
   },
   "flori": {
-    "hours": 11.33,
+    "hours": 13.83,
     "capacity": 7.2,
     "items": [
       {
@@ -244,12 +244,12 @@
         ]
       },
       {
-        "title": "03. W Statue 2 buc XL + L",
-        "hours": 7.5,
+        "title": "03. W Statue 3 buc XL + L",
+        "hours": 10,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236146, #236153, ds-aycz-554-417131264",
+        "orderName": "#236146, #236153, ds-aycz-554-417131264, #236164",
         "orderLinks": [
           {
             "name": "#236146",
@@ -264,6 +264,11 @@
           {
             "name": "ds-aycz-554-417131264",
             "url": null,
+            "cod": false
+          },
+          {
+            "name": "#236164",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483079278916",
             "cod": false
           }
         ]
@@ -408,8 +413,8 @@
       ]
     },
     {
-      "name": "W Statue 2 buc XL + L",
-      "orderName": "#236146, #236153, ds-aycz-554-417131264",
+      "name": "W Statue 3 buc XL + L",
+      "orderName": "#236146, #236153, ds-aycz-554-417131264, #236164",
       "orderLinks": [
         {
           "name": "#236146",
@@ -425,10 +430,15 @@
           "name": "ds-aycz-554-417131264",
           "url": null,
           "cod": false
+        },
+        {
+          "name": "#236164",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483079278916",
+          "cod": false
         }
       ],
       "category": "Windbreaker",
-      "hours": 7.5,
+      "hours": 10,
       "leftover": false,
       "tags": [
         "shopify"
@@ -610,12 +620,34 @@
       ]
     },
     {
-      "name": "W Pink S",
-      "orderName": "#236163",
+      "name": "W Pink S + XL",
+      "orderName": "#236163, #236164",
       "orderLinks": [
         {
           "name": "#236163",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11481100779844",
+          "cod": false
+        },
+        {
+          "name": "#236164",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483079278916",
+          "cod": false
+        }
+      ],
+      "category": "Windbreaker",
+      "hours": 5,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "W Mauve XL",
+      "orderName": "#236164",
+      "orderLinks": [
+        {
+          "name": "#236164",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483079278916",
           "cod": false
         }
       ],
