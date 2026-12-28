@@ -2418,13 +2418,17 @@ function profitTargetBoxHtml() {
   const est = computeCurrentMonthPnlEstimate(computeBaselineAverage(pnlDataCache));
   const now = est.netWithIncoming;
   const share = Math.max(0, Math.min(1, now / PROFIT_TARGET_MONTHLY));
-  const left = PROFIT_TARGET_MONTHLY - now;
+  const fmt0 = (n) => Math.round(n).toLocaleString('ro-RO');
+  const tone = now >= PROFIT_TARGET_MONTHLY ? 'var(--good)' : now >= 0 ? 'var(--warn)' : 'var(--bad)';
+  // Compact (owner 29.12: "ocupa prea mult spatiu"): un rand + bara subtire.
   return '' +
-    '<div class="tot-box ' + (now >= PROFIT_TARGET_MONTHLY ? 'good' : now >= 0 ? '' : 'bad') + '">' +
-      '<div class="tot-label">Tinta de profit &middot; ' + fmtMoney(PROFIT_TARGET_MONTHLY) + ' pe luna</div>' +
-      '<div class="tot-value" style="margin-bottom:4px">' + (now >= 0 ? '+' : '') + fmtMoney(now) + ' <span style="font-size:0.95rem;font-weight:600;color:var(--text-dim)">acum &middot; ' + Math.round((now / PROFIT_TARGET_MONTHLY) * 100) + '% din tinta</span></div>' +
-      '<div class="tot-bar"><span style="width:' + (share * 100).toFixed(1) + '%;background:' + (now >= PROFIT_TARGET_MONTHLY ? 'var(--good)' : 'var(--warn)') + '"></span></div>' +
-      '<div class="item-sub" style="margin-top:8px">' + (left > 0 ? 'Mai lipsesc ' + fmtMoney(left) + ' pe luna.' : 'Tinta e atinsa luna aceasta.') + ' Acum = rezultatul net estimat pentru toata luna curenta: Shopify (cu About You) + Wolf &amp; Badger + B2B, minus costurile reale. E profit pe hartie, nu bani in cont: nu scade datoriile vechi si o parte se incaseaza in lunile urmatoare.</div>' +
+    '<div class="tot-box" style="padding:10px 14px;margin-bottom:12px" title="Rezultat net estimat pentru toata luna: Shopify (cu About You) + Wolf &amp; Badger + B2B, minus costurile reale. Profit pe hartie, nu bani in cont.">' +
+      '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap">' +
+        '<span class="tot-label">Profit luna &middot; tinta ' + fmt0(PROFIT_TARGET_MONTHLY) + '</span>' +
+        '<span style="font-weight:800;font-variant-numeric:tabular-nums;color:' + tone + '">' + (now >= 0 ? '+' : '&minus;') + fmt0(Math.abs(now)) + ' lei &middot; ' + Math.round((now / PROFIT_TARGET_MONTHLY) * 100) + '%</span>' +
+      '</div>' +
+      '<div class="tot-bar"><span style="width:' + (share * 100).toFixed(1) + '%;background:' + tone + '"></span></div>' +
+      '<div class="item-sub" style="margin-top:5px;font-size:0.7rem">estimat, pe hartie &middot; nu bani in cont</div>' +
     '</div>';
 }
 
