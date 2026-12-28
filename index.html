@@ -1823,11 +1823,56 @@ function computeCurrentMonthPnlEstimate(baselineT) {
   const incomingB2BTotal = loadIncomingProjects().reduce((s, p) => s + p.amount, 0);
   const runRate = computeCurrentMonthRunRate();
   const d2cEstimate = runRate ? runRate.projected : baselineT.revenue;
+  // Wolf & Badger: bani de incasat dupa comisioane (din comenzile reale).
+  const wbNet = baselineT.real ? baselineT.real.wbNet : 0;
   const costsTotal = baselineT.cogs + baselineT.marketing + baselineT.salaries + baselineT.taxes + baselineT.other;
-  const netEstimate = d2cEstimate - costsTotal;
-  const revenueWithIncoming = d2cEstimate + incomingB2BTotal;
+  const netEstimate = d2cEstimate + wbNet - costsTotal;
+  const revenueWithIncoming = d2cEstimate + wbNet + incomingB2BTotal;
   const netWithIncoming = netEstimate + incomingB2BTotal;
-  return { incomingB2BTotal, d2cEstimate, costsTotal, netEstimate, revenueWithIncoming, netWithIncoming };
+  return { incomingB2BTotal, d2cEstimate, wbNet, costsTotal, netEstimate, revenueWithIncoming, netWithIncoming, real: baselineT.real || null };
+}
+
+// Costurile lunii curente din cifre reale (owner 28.12.2026: "vreau sa
+// folosim cifre reale in dashboard"), nu din media istorica:
+//  - vanzari Shopify (cu About You), reclame Meta, comenzi Wolf & Badger si
+//    facturile de materiale/print din e-Factura vin din profit-data.json;
+//  - sumele fixe de mai jos sunt din acte (model 13.11.2026, extrase +
+//    facturi) si se actualizeaza manual cand se schimba echipa/chiria.
+const REAL_COST_MODEL = {
+  salaryTaxes: 5046,     // BS + CAM 4.714 + impozit CDA 332
+  microTax: 633,
+  otherFixed: 14650,     // chirie, contabilitate, programe, curieri, combustibil, comisioane banca (Exnos e in facturile de materiale)
+  vatShare: 0.12,        // TVA de plata ~ 12% din vanzarile Shopify - 1.000
+  vatFlat: -1000,
+  collectionLoss: 0.052, // incasat efectiv 94,8% din vanzarile site-ului (refuzuri ramburs, retururi, comisioane de plata)
+  ayCommission: 0.1415,  // About You: 13% comision + 1,15% taxa de plata
+  materialsFallback: 0.16,
+};
+function computeRealMonthModel() {
+  const run = computeCurrentMonthRunRate();
+  const months = profitDataCache && profitDataCache.months;
+  if (!run || !months) return null;
+  const now = new Date();
+  const m = months[now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0')];
+  if (!m) return null;
+  const C = REAL_COST_MODEL;
+  const f = run.daysInMonth / run.daysElapsed;
+  const shopify = run.projected;
+  const ay = (m.ayRevenue || 0) * f;
+  const wbNet = m.wb ? m.wb.netRon * f : 0;
+  // Materiale: facturile primite (luna trecuta + luna curenta) raportate la vanzarile Shopify din aceleasi luni.
+  let inv = 0, rev = 0;
+  for (const x of Object.values(months)) if (x.materialsInvoiced != null) { inv += x.materialsInvoiced; rev += x.revenue; }
+  const materialsShare = inv > 0 && rev > 0 ? inv / rev : C.materialsFallback;
+  const incoming = loadIncomingProjects().reduce((s, p) => s + p.amount, 0);
+  const vat = Math.max(0, C.vatShare * shopify + C.vatFlat) + incoming * 21 / 121;
+  return {
+    wbNet, wbOrders: m.wb ? m.wb.orders : 0, ay, materialsShare,
+    cogs: materialsShare * shopify,
+    marketing: (m.adSpend || 0) * f,
+    taxes: C.salaryTaxes + C.microTax + vat,
+    other: C.otherFixed + C.collectionLoss * (shopify - ay) + C.ayCommission * ay,
+  };
 }
 
 function renderProfit(data, root) {
@@ -1983,8 +2028,8 @@ function computeBaselineAverage(data) {
   const totalProjectCost = Object.values(data.projectCosts).reduce((s, p) => s + p.cost, 0);
   const d2c = sum('d2c') / n;
   const revenue = d2c;
-  const cogs = (sum('cogs') - totalProjectCost) / n;
-  const marketing = sumRecent('marketing') / rn;
+  let cogs = (sum('cogs') - totalProjectCost) / n;
+  let marketing = sumRecent('marketing') / rn;
   const salaries = Object.values(CURRENT_TEAM_SALARIES).reduce((a, b) => a + b, 0);
   // Taxe: folosim suma reala platita deja luna asta (CURRENT_MONTH_TAXES_PAID)
   // ca baza cunoscuta -- mai precisa decat orice estimare. "Taxe" e un bucket
@@ -1998,17 +2043,21 @@ function computeBaselineAverage(data) {
   // suma reala platita.
   const knownTaxesPaid = Object.values(CURRENT_MONTH_TAXES_PAID).reduce((a, b) => a + b, 0);
   const taxRate = sum('taxes') / sum('revenue');
-  const taxes = knownTaxesPaid > 0 ? knownTaxesPaid : revenue * taxRate;
+  let taxes = knownTaxesPaid > 0 ? knownTaxesPaid : revenue * taxRate;
   // "Personal" (calatorii + cumparaturi card firma) nu e cost real de
   // business -- scazut DOAR din baseline-ul Luna curenta, istoricul
   // (Toate/3/6 luni) ramane neatins.
   const personalCat = (data.categoryBreakdown || []).find((c) => c.name.startsWith('Personal'));
   const personalMonthlyAvg = personalCat ? personalCat.val / n : 0;
-  const other = sumRecent('other') / rn - personalMonthlyAvg;
+  let other = sumRecent('other') / rn - personalMonthlyAvg;
+  // Cifre reale pt luna curenta cand exista (vezi computeRealMonthModel);
+  // mediile istorice de mai sus raman doar ca rezerva.
+  const real = computeRealMonthModel();
+  if (real) { cogs = real.cogs; marketing = real.marketing; taxes = real.taxes; other = real.other; }
   const net = revenue - (cogs + marketing + salaries + taxes + other);
   return {
-    label: 'Medie ' + n + ' luni (D2C, fara B2B)', d2c, b2bProject: 0, b2bOther: 0, revenue,
-    cogs, marketing, salaries, taxes, other, net, klarnaMissing: false,
+    label: real ? 'Luna curenta (cifre reale)' : 'Medie ' + n + ' luni (D2C, fara B2B)', d2c, b2bProject: 0, b2bOther: 0, revenue,
+    cogs, marketing, salaries, taxes, other, net, klarnaMissing: false, real,
   };
 }
 
@@ -2020,7 +2069,7 @@ function buildCurrentMonthEstimateRow(data) {
   const avg = computeBaselineAverage(data);
   const runRate = computeCurrentMonthRunRate();
   const d2c = runRate ? runRate.projected : avg.revenue;
-  const incomingB2BTotal = loadIncomingProjects().reduce((s, p) => s + p.amount, 0);
+  const incomingB2BTotal = loadIncomingProjects().reduce((s, p) => s + p.amount, 0) + (avg.real ? avg.real.wbNet : 0);
   const revenue = d2c + incomingB2BTotal;
   const net = revenue - (avg.cogs + avg.marketing + avg.salaries + avg.taxes + avg.other);
   const monthName = new Date().toLocaleDateString('ro-RO', { month: 'short', year: 'numeric' });
@@ -2140,9 +2189,11 @@ function renderPnlPeriod(root) {
     statCard('Venit D2C estimat (luna curenta)', fmtMoney(d2cEstimate), runRate
       ? fmtMoney(runRate.actual) + ' in ' + runRate.daysElapsed + ' din ' + runRate.daysInMonth + ' zile -- proiectat pe rulaj real'
       : 'medie D2C pe ' + data.rows.length + ' luni (inca nu avem vanzari reale pt luna asta)') +
-    statCard('Venit estimat (D2C + B2B incoming)', fmtMoney(revenueWithIncoming), incomingB2BTotal > 0 ? 'D2C ' + fmtMoney(d2cEstimate) + ' + B2B incoming ' + fmtMoney(incomingB2BTotal) : 'niciun proiect B2B incoming adaugat inca') +
-    statCard('Costuri medii / luna', fmtMoney(costsTotal), 'COGS (medie ' + data.rows.length + ' luni, fara cost proiecte) · restul (medie ultimele 4 luni)', null, costsTooltip(data.rows.length, 4)) +
-    statCard('Rezultat net estimat', (netWithIncoming >= 0 ? '+' : '') + fmtMoney(netWithIncoming), incomingB2BTotal > 0 ? 'D2C real + B2B incoming (' + fmtMoney(incomingB2BTotal) + ')' : 'pe baza vanzarilor D2C reale, fara proiecte B2B', netWithIncoming >= 0 ? 'good' : 'bad')
+    statCard('Venit estimat (Shopify + W&amp;B + B2B)', fmtMoney(revenueWithIncoming), 'Shopify ' + fmtMoney(d2cEstimate) + (pnlEstimate.wbNet ? ' + Wolf &amp; Badger ' + fmtMoney(pnlEstimate.wbNet) + ' (dupa comisioane)' : '') + (incomingB2BTotal > 0 ? ' + B2B ' + fmtMoney(incomingB2BTotal) : '')) +
+    (pnlEstimate.real
+      ? statCard('Costuri luna curenta', fmtMoney(costsTotal), 'materiale din facturi (' + (pnlEstimate.real.materialsShare * 100).toFixed(1).replace('.', ',') + '% din vanzari) · reclame reale · salarii, taxe si costuri fixe din acte', null, costsTooltip())
+      : statCard('Costuri medii / luna', fmtMoney(costsTotal), 'COGS (medie ' + data.rows.length + ' luni, fara cost proiecte) · restul (medie ultimele 4 luni)', null, costsTooltip(data.rows.length, 4))) +
+    statCard('Rezultat net estimat', (netWithIncoming >= 0 ? '+' : '') + fmtMoney(netWithIncoming), pnlEstimate.real ? 'Shopify + Wolf &amp; Badger + B2B, minus costurile reale' : (incomingB2BTotal > 0 ? 'D2C real + B2B incoming (' + fmtMoney(incomingB2BTotal) + ')' : 'pe baza vanzarilor D2C reale, fara proiecte B2B'), netWithIncoming >= 0 ? 'good' : 'bad')
     :
     statCard('Venit total (' + (periodLabel || filteredRows.length + ' luni') + ')', fmtMoney(t.revenue), 'D2C ' + Math.round(t.d2c / 1000) + 'k &middot; B2B proiecte ' + Math.round(t.b2bProject / 1000) + 'k &middot; B2B altele ' + Math.round(t.b2bOther / 1000) + 'k' + (pnlPeriod === data.rows.length ? ' &middot; include luna curenta (estimat)' : '')) +
     statCard('Costuri totale', fmtMoney(t.cogs + t.marketing + t.salaries + t.taxes + t.other), 'COGS, marketing, salarii, taxe, altele', null, costsTooltip()) +
@@ -2380,7 +2431,7 @@ function renderOverview(prod, profit, pnl, root) {
         '<div class="tot-label">Tinta de profit &middot; ' + fmtMoney(PROFIT_TARGET_MONTHLY) + ' pe luna</div>' +
         '<div class="tot-value" style="margin-bottom:4px">' + (now >= 0 ? '+' : '') + fmtMoney(now) + ' <span style="font-size:0.95rem;font-weight:600;color:var(--text-dim)">acum &middot; ' + Math.round((now / PROFIT_TARGET_MONTHLY) * 100) + '% din tinta</span></div>' +
         '<div class="tot-bar"><span style="width:' + (share * 100).toFixed(1) + '%;background:' + (now >= PROFIT_TARGET_MONTHLY ? 'var(--good)' : 'var(--warn)') + '"></span></div>' +
-        '<div class="item-sub" style="margin-top:8px">' + (left > 0 ? 'Mai lipsesc ' + fmtMoney(left) + ' pe luna.' : 'Tinta e atinsa luna aceasta.') + ' Acum = rezultatul net estimat al lunii curente (vanzari reale + B2B, minus toate costurile).</div>' +
+        '<div class="item-sub" style="margin-top:8px">' + (left > 0 ? 'Mai lipsesc ' + fmtMoney(left) + ' pe luna.' : 'Tinta e atinsa luna aceasta.') + ' Acum = rezultatul net estimat al lunii curente: Shopify (cu About You) + Wolf &amp; Badger + B2B, minus costurile reale.</div>' +
       '</div>';
   }
 
@@ -2419,7 +2470,7 @@ function renderOverview(prod, profit, pnl, root) {
     cards.push(statCard(
       'Rezultat net estimat (luna curenta)',
       (pnlEstimate.netWithIncoming >= 0 ? '+' : '') + fmtMoney(pnlEstimate.netWithIncoming),
-      pnlEstimate.incomingB2BTotal > 0 ? 'D2C real + B2B incoming (' + fmtMoney(pnlEstimate.incomingB2BTotal) + ')' : 'pe baza vanzarilor D2C reale, fara proiecte B2B',
+      pnlEstimate.real ? 'Shopify + W&amp;B ' + fmtMoney(pnlEstimate.wbNet) + ' + B2B ' + fmtMoney(pnlEstimate.incomingB2BTotal) + ', costuri reale' : (pnlEstimate.incomingB2BTotal > 0 ? 'D2C real + B2B incoming (' + fmtMoney(pnlEstimate.incomingB2BTotal) + ')' : 'pe baza vanzarilor D2C reale, fara proiecte B2B'),
       pnlEstimate.netWithIncoming >= 0 ? 'good' : 'bad'
     ));
   }
@@ -2588,7 +2639,7 @@ function renderMonthEstimateSection(pnlData) {
   const round2 = (n) => Math.round(n * 100) / 100;
   const avg = computeBaselineAverage(pnlData);
   const runRate = computeCurrentMonthRunRate();
-  const incomingTotal = loadIncomingProjects().reduce((s, p) => s + p.amount, 0);
+  const incomingTotal = loadIncomingProjects().reduce((s, p) => s + p.amount, 0) + (avg.real ? avg.real.wbNet : 0);
   const defaults = {
     d2c: round2(runRate ? runRate.projected : avg.d2c), b2bOther: round2(incomingTotal), cogs: round2(avg.cogs), marketing: round2(avg.marketing),
     salaries: round2(avg.salaries), taxes: round2(avg.taxes), other: round2(avg.other),
