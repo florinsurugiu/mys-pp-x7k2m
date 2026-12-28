@@ -2419,7 +2419,7 @@ function profitTargetBoxHtml() {
   const now = est.netWithIncoming;
   const share = Math.max(0, Math.min(1, now / PROFIT_TARGET_MONTHLY));
   const left = PROFIT_TARGET_MONTHLY - now;
-  return
+  return '' +
     '<div class="tot-box ' + (now >= PROFIT_TARGET_MONTHLY ? 'good' : now >= 0 ? '' : 'bad') + '">' +
       '<div class="tot-label">Tinta de profit &middot; ' + fmtMoney(PROFIT_TARGET_MONTHLY) + ' pe luna</div>' +
       '<div class="tot-value" style="margin-bottom:4px">' + (now >= 0 ? '+' : '') + fmtMoney(now) + ' <span style="font-size:0.95rem;font-weight:600;color:var(--text-dim)">acum &middot; ' + Math.round((now / PROFIT_TARGET_MONTHLY) * 100) + '% din tinta</span></div>' +
