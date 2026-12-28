@@ -1810,8 +1810,13 @@ function computeCurrentMonthRunRate() {
   const actual = monthDays.reduce((s, d) => s + d.revenue, 0);
   const actualProfit = monthDays.reduce((s, d) => s + d.netProfit, 0);
   const daysElapsed = monthDays.length;
-  const projected = (actual / daysElapsed) * daysInMonth;
-  const projectedProfit = (actualProfit / daysElapsed) * daysInMonth;
+  // Zilele ramase se proiecteaza la ritmul ultimelor 7 zile, nu la media
+  // lunii (verificare 29.12.2026: sfarsitul de luna era mai slab decat media
+  // si proiectia iesea umflata).
+  const last = monthDays.slice(-7);
+  const remaining = daysInMonth - daysElapsed;
+  const projected = actual + (last.reduce((s, d) => s + d.revenue, 0) / last.length) * remaining;
+  const projectedProfit = actualProfit + (last.reduce((s, d) => s + d.netProfit, 0) / last.length) * remaining;
   return { actual, actualProfit, daysElapsed, daysInMonth, projected, projectedProfit };
 }
 
@@ -1843,7 +1848,8 @@ function computeCurrentMonthPnlEstimate(baselineT) {
 const REAL_COST_MODEL = {
   salaryTaxes: 5046,     // BS + CAM 4.714 + impozit CDA 332
   microTax: 633,
-  otherFixed: 14650,     // chirie, contabilitate, programe, curieri, combustibil, comisioane banca (Exnos e in facturile de materiale)
+  otherFixed: 16560,     // chirie, contabilitate, programe, curieri, combustibil, comisioane banca + abonament Wolf & Badger 1.909,47 (platit 06.12.2026; lipsea pana la verificarea din 29.12). Exnos e in facturile de materiale.
+  laterReturns: 0.0675,  // retururi rambursate DUPA sfarsitul lunii: 3.637 lei din comenzile de noiembrie 2026 au fost rambursate in decembrie (6,75%)
   vatShare: 0.12,        // TVA de plata ~ 12% din vanzarile Shopify - 1.000
   vatFlat: -1000,
   collectionLoss: 0.052, // incasat efectiv 94,8% din vanzarile site-ului (refuzuri ramburs, retururi, comisioane de plata)
@@ -1858,7 +1864,7 @@ function computeRealMonthModel() {
   const m = months[now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0')];
   if (!m) return null;
   const C = REAL_COST_MODEL;
-  const f = run.daysInMonth / run.daysElapsed;
+  const f = run.actual > 0 ? run.projected / run.actual : run.daysInMonth / run.daysElapsed;
   const shopify = run.projected;
   const ay = (m.ayRevenue || 0) * f;
   const wbNet = m.wb ? m.wb.netRon * f : 0;
@@ -1873,7 +1879,7 @@ function computeRealMonthModel() {
     cogs: materialsShare * shopify,
     marketing: (m.adSpend || 0) * f,
     taxes: C.salaryTaxes + C.microTax + vat,
-    other: C.otherFixed + C.collectionLoss * (shopify - ay) + C.ayCommission * ay,
+    other: C.otherFixed + C.collectionLoss * (shopify - ay) + C.laterReturns * (shopify - ay) * (100 / 121) + C.ayCommission * ay,
   };
 }
 
@@ -2428,7 +2434,7 @@ function profitTargetBoxHtml() {
         '<span style="font-weight:800;font-variant-numeric:tabular-nums;color:' + tone + '">' + (now >= 0 ? '+' : '&minus;') + fmt0(Math.abs(now)) + ' lei &middot; ' + Math.round((now / PROFIT_TARGET_MONTHLY) * 100) + '%</span>' +
       '</div>' +
       '<div class="tot-bar"><span style="width:' + (share * 100).toFixed(1) + '%;background:' + tone + '"></span></div>' +
-      '<div class="item-sub" style="margin-top:5px;font-size:0.7rem">estimat, pe hartie &middot; nu bani in cont</div>' +
+      '<div class="item-sub" style="margin-top:5px;font-size:0.7rem">estimat, inainte de impozitul pe profit &middot; nu bani in cont</div>' +
     '</div>';
 }
 
