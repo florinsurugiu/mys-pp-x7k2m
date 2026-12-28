@@ -556,6 +556,7 @@
     </div>
   </div>
   <div class="tab-panel active" id="panel-cash">
+    <div id="root-target"></div>
     <div id="root-cash">
       <div class="loading">Se incarca datele...</div>
     </div>
@@ -684,6 +685,7 @@ async function load() {
   } catch (e) {
     document.getElementById('root-overview').innerHTML = '<div class="error">Nu am putut calcula overview (' + e.message + ').</div>';
   }
+  try { document.getElementById('root-target').innerHTML = profitTargetBoxHtml(); } catch (e) {}
 
   meta.innerHTML = metaParts.map((p) => {
     const ageMs = Date.now() - new Date(p.iso).getTime();
@@ -2409,6 +2411,23 @@ function computeRecommendations(prod, profit, pnl) {
  * renderTrends/renderProfit pana ruleaza asta (ultimul apel din load()). */
 const PROFIT_TARGET_MONTHLY = 17000;
 
+/** Caseta "Tinta de profit" (Cashflow + Overview). '' cat timp lipsesc datele. */
+function profitTargetBoxHtml() {
+  if (!pnlDataCache || !profitDataCache) return '';
+
+  const est = computeCurrentMonthPnlEstimate(computeBaselineAverage(pnlDataCache));
+  const now = est.netWithIncoming;
+  const share = Math.max(0, Math.min(1, now / PROFIT_TARGET_MONTHLY));
+  const left = PROFIT_TARGET_MONTHLY - now;
+  return
+    '<div class="tot-box ' + (now >= PROFIT_TARGET_MONTHLY ? 'good' : now >= 0 ? '' : 'bad') + '">' +
+      '<div class="tot-label">Tinta de profit &middot; ' + fmtMoney(PROFIT_TARGET_MONTHLY) + ' pe luna</div>' +
+      '<div class="tot-value" style="margin-bottom:4px">' + (now >= 0 ? '+' : '') + fmtMoney(now) + ' <span style="font-size:0.95rem;font-weight:600;color:var(--text-dim)">acum &middot; ' + Math.round((now / PROFIT_TARGET_MONTHLY) * 100) + '% din tinta</span></div>' +
+      '<div class="tot-bar"><span style="width:' + (share * 100).toFixed(1) + '%;background:' + (now >= PROFIT_TARGET_MONTHLY ? 'var(--good)' : 'var(--warn)') + '"></span></div>' +
+      '<div class="item-sub" style="margin-top:8px">' + (left > 0 ? 'Mai lipsesc ' + fmtMoney(left) + ' pe luna.' : 'Tinta e atinsa luna aceasta.') + ' Acum = rezultatul net estimat pentru toata luna curenta: Shopify (cu About You) + Wolf &amp; Badger + B2B, minus costurile reale. E profit pe hartie, nu bani in cont: nu scade datoriile vechi si o parte se incaseaza in lunile urmatoare.</div>' +
+    '</div>';
+}
+
 function renderOverview(prod, profit, pnl, root) {
   const statCard = (label, value, sub, cls) =>
     '<div class="stat-card"><div class="stat-label">' + label + '</div>' +
@@ -2420,20 +2439,7 @@ function renderOverview(prod, profit, pnl, root) {
   // Tinta de profit a owner-ului (28.12.2026): 17.000 lei / luna. "Acum" =
   // acelasi "Rezultat net estimat (luna curenta)" de mai jos, ca sa nu
   // apara doua cifre de profit diferite.
-  let targetBox = '';
-  if (pnl && pnlDataCache) {
-    const est = computeCurrentMonthPnlEstimate(computeBaselineAverage(pnlDataCache));
-    const now = est.netWithIncoming;
-    const share = Math.max(0, Math.min(1, now / PROFIT_TARGET_MONTHLY));
-    const left = PROFIT_TARGET_MONTHLY - now;
-    targetBox =
-      '<div class="tot-box ' + (now >= PROFIT_TARGET_MONTHLY ? 'good' : now >= 0 ? '' : 'bad') + '">' +
-        '<div class="tot-label">Tinta de profit &middot; ' + fmtMoney(PROFIT_TARGET_MONTHLY) + ' pe luna</div>' +
-        '<div class="tot-value" style="margin-bottom:4px">' + (now >= 0 ? '+' : '') + fmtMoney(now) + ' <span style="font-size:0.95rem;font-weight:600;color:var(--text-dim)">acum &middot; ' + Math.round((now / PROFIT_TARGET_MONTHLY) * 100) + '% din tinta</span></div>' +
-        '<div class="tot-bar"><span style="width:' + (share * 100).toFixed(1) + '%;background:' + (now >= PROFIT_TARGET_MONTHLY ? 'var(--good)' : 'var(--warn)') + '"></span></div>' +
-        '<div class="item-sub" style="margin-top:8px">' + (left > 0 ? 'Mai lipsesc ' + fmtMoney(left) + ' pe luna.' : 'Tinta e atinsa luna aceasta.') + ' Acum = rezultatul net estimat al lunii curente: Shopify (cu About You) + Wolf &amp; Badger + B2B, minus costurile reale.</div>' +
-      '</div>';
-  }
+  const targetBox = pnl ? profitTargetBoxHtml() : '';
 
   if (prod) {
     const carlCount = (prod.croit || []).length;
