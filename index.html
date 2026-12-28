@@ -2356,6 +2356,8 @@ function computeRecommendations(prod, profit, pnl) {
  * prin fiecare -- foloseste ce e deja incarcat (nu face fetch separat).
  * trendsDataCache/profitDataCache sunt globale, populate deja de
  * renderTrends/renderProfit pana ruleaza asta (ultimul apel din load()). */
+const PROFIT_TARGET_MONTHLY = 17000;
+
 function renderOverview(prod, profit, pnl, root) {
   const statCard = (label, value, sub, cls) =>
     '<div class="stat-card"><div class="stat-label">' + label + '</div>' +
@@ -2363,6 +2365,24 @@ function renderOverview(prod, profit, pnl, root) {
     (sub ? '<div class="stat-sub">' + sub + '</div>' : '') + '</div>';
 
   const cards = [];
+
+  // Tinta de profit a owner-ului (28.12.2026): 17.000 lei / luna. "Acum" =
+  // acelasi "Rezultat net estimat (luna curenta)" de mai jos, ca sa nu
+  // apara doua cifre de profit diferite.
+  let targetBox = '';
+  if (pnl && pnlDataCache) {
+    const est = computeCurrentMonthPnlEstimate(computeBaselineAverage(pnlDataCache));
+    const now = est.netWithIncoming;
+    const share = Math.max(0, Math.min(1, now / PROFIT_TARGET_MONTHLY));
+    const left = PROFIT_TARGET_MONTHLY - now;
+    targetBox =
+      '<div class="tot-box ' + (now >= PROFIT_TARGET_MONTHLY ? 'good' : now >= 0 ? '' : 'bad') + '">' +
+        '<div class="tot-label">Tinta de profit &middot; ' + fmtMoney(PROFIT_TARGET_MONTHLY) + ' pe luna</div>' +
+        '<div class="tot-value" style="margin-bottom:4px">' + (now >= 0 ? '+' : '') + fmtMoney(now) + ' <span style="font-size:0.95rem;font-weight:600;color:var(--text-dim)">acum &middot; ' + Math.round((now / PROFIT_TARGET_MONTHLY) * 100) + '% din tinta</span></div>' +
+        '<div class="tot-bar"><span style="width:' + (share * 100).toFixed(1) + '%;background:' + (now >= PROFIT_TARGET_MONTHLY ? 'var(--good)' : 'var(--warn)') + '"></span></div>' +
+        '<div class="item-sub" style="margin-top:8px">' + (left > 0 ? 'Mai lipsesc ' + fmtMoney(left) + ' pe luna.' : 'Tinta e atinsa luna aceasta.') + ' Acum = rezultatul net estimat al lunii curente (vanzari reale + B2B, minus toate costurile).</div>' +
+      '</div>';
+  }
 
   if (prod) {
     const carlCount = (prod.croit || []).length;
@@ -2423,7 +2443,7 @@ function renderOverview(prod, profit, pnl, root) {
   ));
 
   root.innerHTML = cards.length
-    ? '<div class="stat-grid">' + cards.join('') + '</div>'
+    ? targetBox + '<div class="stat-grid">' + cards.join('') + '</div>'
     : '<div class="empty">Inca se incarca datele celorlalte tab-uri.</div>';
 }
 
