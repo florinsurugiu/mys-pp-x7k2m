@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T09:45:32.034Z",
+  "generatedAt": "2026-12-29T17:35:45.718Z",
   "planDate": "2026-12-29",
   "unmatchedProducts": [
     "[#236157] Côte Bleue Short Sleeve Shirt",
@@ -130,7 +130,7 @@
     }
   ],
   "felicia": {
-    "hours": 10.83,
+    "hours": 7.5,
     "capacity": 7.2,
     "items": [
       {
@@ -144,68 +144,22 @@
         "orderLinks": []
       },
       {
-        "title": "02. T negru S",
-        "hours": 0.67,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236138",
-        "orderLinks": [
-          {
-            "name": "#236138",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. H Patch XXL",
-        "hours": 3,
+        "title": "02. W 3rd eye XL + S",
+        "hours": 5,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236138",
+        "orderName": "#236146, #236166",
         "orderLinks": [
           {
-            "name": "#236138",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "04. T Negru XS + XXL",
-        "hours": 4,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236149, #236161",
-        "orderLinks": [
-          {
-            "name": "#236149",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11475747078468",
+            "name": "#236146",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
             "cod": false
           },
           {
-            "name": "#236161",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11479631888708",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "05. T Split Alb XL",
-        "hours": 0.67,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236138",
-        "orderLinks": [
-          {
-            "name": "#236138",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-            "cod": false
+            "name": "#236166",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11485264773444",
+            "cod": true
           }
         ]
       }
@@ -241,27 +195,58 @@
         ]
       },
       {
-        "title": "02. W 3rd eye XL + S",
-        "hours": 5,
+        "title": "02. T negru S",
+        "hours": 1.33,
         "tags": [
-          "shopify"
+          "shopify",
+          "buffer"
         ],
-        "orderName": "#236146, #236166",
+        "orderName": "#236138, #236167",
         "orderLinks": [
           {
-            "name": "#236146",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
+            "name": "#236138",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
             "cod": false
           },
           {
-            "name": "#236166",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11485264773444",
-            "cod": true
+            "name": "#236167",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11486292738372",
+            "cod": false
           }
         ]
       },
       {
-        "title": "03. W Statue 2 buc XL",
+        "title": "03. H Patch XXL",
+        "hours": 3,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236138",
+        "orderLinks": [
+          {
+            "name": "#236138",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "04. T Split Alb XL",
+        "hours": 0.67,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236138",
+        "orderLinks": [
+          {
+            "name": "#236138",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "05. W Statue 2 buc XL",
         "hours": 5,
         "tags": [
           "shopify"
@@ -547,6 +532,23 @@
       "tags": [
         "shopify"
       ]
+    },
+    {
+      "name": "W Retro S",
+      "orderName": "#236167",
+      "orderLinks": [
+        {
+          "name": "#236167",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11486292738372",
+          "cod": false
+        }
+      ],
+      "category": "Windbreaker",
+      "hours": 2.5,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
     }
   ],
   "croitBuffer": [
@@ -593,16 +595,6 @@
     {
       "gid": "1219541318459146",
       "name": "T porto S",
-      "orderName": null,
-      "category": "Tricou simplu",
-      "tags": [
-        "predicted",
-        "asana"
-      ]
-    },
-    {
-      "gid": "1219066658821320",
-      "name": "T negru L",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
