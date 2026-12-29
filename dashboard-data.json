@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-28T18:53:22.755Z",
-  "planDate": "2026-12-28",
+  "generatedAt": "2026-12-29T02:18:30.382Z",
+  "planDate": "2026-12-29",
   "unmatchedProducts": [
     "[#236135] Fragmented Sleeves Shirt Cream",
     "[#236135] Fragmented Sleeves Shirt B/W",
@@ -100,117 +100,42 @@
       "hours": 0.6667
     },
     {
-      "productId": "gid://shopify/Product/8649104851268",
-      "title": "Oversized Cotton White T-shirt Spirit",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/oversized-cotton-white-t-shirt-spirit-208380_030235ea-5578-4880-b7fb-9d370800162c.jpg?v=1798410621",
+      "productId": "gid://shopify/Product/8871129416004",
+      "title": "Oversized White Ribbon T-shirt",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/oversized-white-ribbon-t-shirt_01_her-front_181f0c89-13e2-4fc2-96f8-3d5010a6c857.jpg?v=1798410577",
       "category": "Tricou simplu",
-      "size": "XL",
+      "size": "XS",
       "hours": 0.6667
+    },
+    {
+      "productId": "gid://shopify/Product/15419494531396",
+      "title": "Aria Scarf Hoodie",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated784.jpg?v=1766876426",
+      "category": "Hanorac bumbac",
+      "size": "L",
+      "hours": 1
+    },
+    {
+      "productId": "gid://shopify/Product/14798693368132",
+      "title": "Black Oversized Love Sweater",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/black-oversized-love-sweater_01_her-front.jpg?v=1798410491",
+      "category": "Hanorac bumbac",
+      "size": "M",
+      "hours": 1
     },
     {
       "productId": "gid://shopify/Product/15412527432004",
       "title": "Untitled Dual Layered Sweater",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated420.jpg?v=1798410621",
       "category": "Hanorac bumbac",
-      "size": "XL",
-      "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/15412296745284",
-      "title": "Offset Black Sweatpants",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated844.jpg?v=1798410535",
-      "category": "Pantalon drept",
-      "size": "M",
-      "hours": 2
-    },
-    {
-      "productId": "gid://shopify/Product/15414916514116",
-      "title": "Reversed Club Shirt",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated315.jpg?v=1798410579",
-      "category": "Camasa Unisex",
       "size": "L",
-      "hours": 1.5
+      "hours": 1
     }
   ],
   "felicia": {
-    "hours": 8.42,
+    "hours": 13.17,
     "capacity": 7.2,
     "items": [
-      {
-        "title": "01. C Gradient Rosu L",
-        "hours": 1.42,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236135",
-        "orderLinks": [
-          {
-            "name": "#236135",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "02. C Blue L",
-        "hours": 1.5,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236135",
-        "orderLinks": [
-          {
-            "name": "#236135",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. H Patch XXL",
-        "hours": 3,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236138",
-        "orderLinks": [
-          {
-            "name": "#236138",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "04. W 3rd eye XL",
-        "hours": 2.5,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236146",
-        "orderLinks": [
-          {
-            "name": "#236146",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
-            "cod": false
-          }
-        ]
-      }
-    ]
-  },
-  "flori": {
-    "hours": 13,
-    "capacity": 7.2,
-    "items": [
-      {
-        "title": "05. T offwhite M ",
-        "hours": 0.67,
-        "tags": [
-          "leftover",
-          "asana",
-          "buffer"
-        ]
-      },
       {
         "title": "01. W animal print S",
         "hours": 2.5,
@@ -279,7 +204,72 @@
         ]
       },
       {
-        "title": "05. T Split Alb XL",
+        "title": "05. C Blue L",
+        "hours": 1.5,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236135",
+        "orderLinks": [
+          {
+            "name": "#236135",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
+            "cod": false
+          }
+        ]
+      }
+    ]
+  },
+  "flori": {
+    "hours": 7.75,
+    "capacity": 7.2,
+    "items": [
+      {
+        "title": "05. T offwhite M ",
+        "hours": 0.67,
+        "tags": [
+          "leftover",
+          "asana",
+          "buffer"
+        ]
+      },
+      {
+        "title": "01. W 3rd eye XL + S",
+        "hours": 5,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236146, #236166",
+        "orderLinks": [
+          {
+            "name": "#236146",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
+            "cod": false
+          },
+          {
+            "name": "#236166",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11485264773444",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "02. C Gradient Rosu L",
+        "hours": 1.42,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236135",
+        "orderLinks": [
+          {
+            "name": "#236135",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. T Split Alb XL",
         "hours": 0.67,
         "tags": [
           "shopify"
@@ -372,6 +362,28 @@
       ]
     },
     {
+      "name": "W 3rd eye XL + S",
+      "orderName": "#236146, #236166",
+      "orderLinks": [
+        {
+          "name": "#236146",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
+          "cod": false
+        },
+        {
+          "name": "#236166",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11485264773444",
+          "cod": true
+        }
+      ],
+      "category": "Windbreaker",
+      "hours": 5,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
       "name": "W Statue 2 buc XL + L",
       "orderName": "#236146, #236153, #236164",
       "orderLinks": [
@@ -461,23 +473,6 @@
       ],
       "category": "Hanorac patchuri",
       "hours": 3,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "W 3rd eye XL",
-      "orderName": "#236146",
-      "orderLinks": [
-        {
-          "name": "#236146",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
-          "cod": false
-        }
-      ],
-      "category": "Windbreaker",
-      "hours": 2.5,
       "leftover": false,
       "tags": [
         "shopify"
