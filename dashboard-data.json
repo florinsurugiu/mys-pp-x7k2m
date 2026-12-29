@@ -1,10 +1,7 @@
 {
-  "generatedAt": "2026-12-29T02:18:30.382Z",
+  "generatedAt": "2026-12-29T09:45:32.034Z",
   "planDate": "2026-12-29",
   "unmatchedProducts": [
-    "[#236135] Fragmented Sleeves Shirt Cream",
-    "[#236135] Fragmented Sleeves Shirt B/W",
-    "[#236151] Complex Minds B/W Hooded Zip Jacket",
     "[#236157] Côte Bleue Short Sleeve Shirt",
     "[#236159] Fragmented Sleeves Shirt Cream",
     "Bermuda Shorts In Blue With Faces Design - Recycled Fabric",
@@ -18,6 +15,14 @@
       "category": "Hanorac bumbac",
       "size": "M",
       "hours": 1
+    },
+    {
+      "productId": "gid://shopify/Product/7843686711533",
+      "title": "Statue DOER  Windbreaker",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_statue.jpg?v=1769644045",
+      "category": "Windbreaker",
+      "size": "L",
+      "hours": 2.5
     },
     {
       "productId": "gid://shopify/Product/15417916752196",
@@ -122,18 +127,10 @@
       "category": "Hanorac bumbac",
       "size": "M",
       "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/15412527432004",
-      "title": "Untitled Dual Layered Sweater",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated420.jpg?v=1798410621",
-      "category": "Hanorac bumbac",
-      "size": "L",
-      "hours": 1
     }
   ],
   "felicia": {
-    "hours": 13.17,
+    "hours": 10.83,
     "capacity": 7.2,
     "items": [
       {
@@ -147,23 +144,7 @@
         "orderLinks": []
       },
       {
-        "title": "02. H layers M (carouri rosii)",
-        "hours": 1,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236165",
-        "orderLinks": [
-          {
-            "name": "#236165",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483779858756",
-            "cod": true
-          }
-        ]
-      },
-      {
-        "title": "03. T negru S",
+        "title": "02. T negru S",
         "hours": 0.67,
         "tags": [
           "shopify",
@@ -179,41 +160,51 @@
         ]
       },
       {
-        "title": "04. W Statue 2 buc XL + L",
-        "hours": 7.5,
+        "title": "03. H Patch XXL",
+        "hours": 3,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236146, #236153, #236164",
+        "orderName": "#236138",
         "orderLinks": [
           {
-            "name": "#236146",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
-            "cod": false
-          },
-          {
-            "name": "#236153",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11478361538884",
-            "cod": true
-          },
-          {
-            "name": "#236164",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483079278916",
+            "name": "#236138",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
             "cod": false
           }
         ]
       },
       {
-        "title": "05. C Blue L",
-        "hours": 1.5,
+        "title": "04. T Negru XS + XXL",
+        "hours": 4,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236135",
+        "orderName": "#236149, #236161",
         "orderLinks": [
           {
-            "name": "#236135",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
+            "name": "#236149",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11475747078468",
+            "cod": false
+          },
+          {
+            "name": "#236161",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11479631888708",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "05. T Split Alb XL",
+        "hours": 0.67,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236138",
+        "orderLinks": [
+          {
+            "name": "#236138",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
             "cod": false
           }
         ]
@@ -221,7 +212,7 @@
     ]
   },
   "flori": {
-    "hours": 7.75,
+    "hours": 11.67,
     "capacity": 7.2,
     "items": [
       {
@@ -234,7 +225,23 @@
         ]
       },
       {
-        "title": "01. W 3rd eye XL + S",
+        "title": "01. H layers M (carouri rosii)",
+        "hours": 1,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236165",
+        "orderLinks": [
+          {
+            "name": "#236165",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483779858756",
+            "cod": true
+          }
+        ]
+      },
+      {
+        "title": "02. W 3rd eye XL + S",
         "hours": 5,
         "tags": [
           "shopify"
@@ -254,31 +261,21 @@
         ]
       },
       {
-        "title": "02. C Gradient Rosu L",
-        "hours": 1.42,
+        "title": "03. W Statue 2 buc XL",
+        "hours": 5,
         "tags": [
           "shopify"
         ],
-        "orderName": "#236135",
+        "orderName": "#236146, #236164",
         "orderLinks": [
           {
-            "name": "#236135",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
+            "name": "#236146",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
             "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. T Split Alb XL",
-        "hours": 0.67,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236138",
-        "orderLinks": [
+          },
           {
-            "name": "#236138",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
+            "name": "#236164",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483079278916",
             "cod": false
           }
         ]
@@ -384,67 +381,6 @@
       ]
     },
     {
-      "name": "W Statue 2 buc XL + L",
-      "orderName": "#236146, #236153, #236164",
-      "orderLinks": [
-        {
-          "name": "#236146",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
-          "cod": false
-        },
-        {
-          "name": "#236153",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11478361538884",
-          "cod": true
-        },
-        {
-          "name": "#236164",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483079278916",
-          "cod": false
-        }
-      ],
-      "category": "Windbreaker",
-      "hours": 7.5,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "C Blue L",
-      "orderName": "#236135",
-      "orderLinks": [
-        {
-          "name": "#236135",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
-          "cod": false
-        }
-      ],
-      "category": "Camasa Unisex",
-      "hours": 1.5,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "C Gradient Rosu L",
-      "orderName": "#236135",
-      "orderLinks": [
-        {
-          "name": "#236135",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11470316536132",
-          "cod": false
-        }
-      ],
-      "category": "Camasa scurta",
-      "hours": 1.4167,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
       "name": "T Split Alb XL",
       "orderName": "#236138",
       "orderLinks": [
@@ -473,6 +409,28 @@
       ],
       "category": "Hanorac patchuri",
       "hours": 3,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "W Statue 2 buc XL",
+      "orderName": "#236146, #236164",
+      "orderLinks": [
+        {
+          "name": "#236146",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
+          "cod": false
+        },
+        {
+          "name": "#236164",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483079278916",
+          "cod": false
+        }
+      ],
+      "category": "Windbreaker",
+      "hours": 5,
       "leftover": false,
       "tags": [
         "shopify"
