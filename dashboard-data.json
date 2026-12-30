@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T03:26:31.203Z",
+  "generatedAt": "2026-12-30T11:11:15.440Z",
   "planDate": "2026-12-30",
   "unmatchedProducts": [
     "[#236157] Côte Bleue Short Sleeve Shirt",
@@ -49,6 +49,14 @@
       "hours": 1
     },
     {
+      "productId": "gid://shopify/Product/8825186812228",
+      "title": "Interchangable Patches Black Hoodie",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/interchangable-patches-black-hoodie_editorial-islanda.jpg?v=1794269768",
+      "category": "Hanorac patchuri",
+      "size": "XL",
+      "hours": 3
+    },
+    {
       "productId": "gid://shopify/Product/7837822812397",
       "title": "Beige  Windbreaker",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated_windbreaker_beige_w4.jpg?v=1798410491",
@@ -57,12 +65,12 @@
       "hours": 2.5
     },
     {
-      "productId": "gid://shopify/Product/15419494531396",
-      "title": "Aria Scarf Hoodie",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated784.jpg?v=1766876426",
-      "category": "Hanorac bumbac",
+      "productId": "gid://shopify/Product/8825186812228",
+      "title": "Interchangable Patches Black Hoodie",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/interchangable-patches-black-hoodie_editorial-islanda.jpg?v=1794269768",
+      "category": "Hanorac patchuri",
       "size": "M",
-      "hours": 1
+      "hours": 3
     },
     {
       "productId": "gid://shopify/Product/9657637437764",
@@ -105,28 +113,20 @@
       "hours": 0.6667
     },
     {
+      "productId": "gid://shopify/Product/14940919628100",
+      "title": "Midnight Essential Tee",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/hf_20261015_113657_b8fd00fb-ca69-4aae-9ef7-bc00df610d60.jpg?v=1798410535",
+      "category": "Tricou simplu",
+      "size": "XL",
+      "hours": 0.6667
+    },
+    {
       "productId": "gid://shopify/Product/14798693368132",
       "title": "Black Oversized Love Sweater",
       "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/black-oversized-love-sweater_01_her-front.jpg?v=1798410491",
       "category": "Hanorac bumbac",
       "size": "M",
       "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/15419494531396",
-      "title": "Aria Scarf Hoodie",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/mysimplicated784.jpg?v=1766876426",
-      "category": "Hanorac bumbac",
-      "size": "XL",
-      "hours": 1
-    },
-    {
-      "productId": "gid://shopify/Product/15003405582660",
-      "title": "Oversized White T-shirt Need Money for Porsche",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/oversized-white-t-shirt-need-money-for-porsche-963850_875afb5f-3ff0-489d-a9d8-48f8532bdbb0.jpg?v=1798410577",
-      "category": "Tricou simplu",
-      "size": "S",
-      "hours": 0.6667
     }
   ],
   "felicia": {
@@ -144,109 +144,7 @@
         "orderLinks": []
       },
       {
-        "title": "02. W 3rd eye XL + S",
-        "hours": 5,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236146, #236166",
-        "orderLinks": [
-          {
-            "name": "#236146",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
-            "cod": false
-          },
-          {
-            "name": "#236166",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11485264773444",
-            "cod": true
-          }
-        ]
-      }
-    ]
-  },
-  "flori": {
-    "hours": 11.67,
-    "capacity": 7.2,
-    "items": [
-      {
-        "title": "05. T offwhite M ",
-        "hours": 0.67,
-        "tags": [
-          "leftover",
-          "asana",
-          "buffer"
-        ]
-      },
-      {
-        "title": "01. H layers M (carouri rosii)",
-        "hours": 1,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236165",
-        "orderLinks": [
-          {
-            "name": "#236165",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483779858756",
-            "cod": true
-          }
-        ]
-      },
-      {
-        "title": "02. T negru S",
-        "hours": 1.33,
-        "tags": [
-          "shopify",
-          "buffer"
-        ],
-        "orderName": "#236138, #236167",
-        "orderLinks": [
-          {
-            "name": "#236138",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-            "cod": false
-          },
-          {
-            "name": "#236167",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11486292738372",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "03. H Patch XXL",
-        "hours": 3,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236138",
-        "orderLinks": [
-          {
-            "name": "#236138",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "04. T Split Alb XL",
-        "hours": 0.67,
-        "tags": [
-          "shopify"
-        ],
-        "orderName": "#236138",
-        "orderLinks": [
-          {
-            "name": "#236138",
-            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-            "cod": false
-          }
-        ]
-      },
-      {
-        "title": "05. W Statue 2 buc XL",
+        "title": "02. W Statue 2 buc XL",
         "hours": 5,
         "tags": [
           "shopify"
@@ -261,6 +159,82 @@
           {
             "name": "#236164",
             "url": "https://admin.shopify.com/store/simplicatedhh/orders/11483079278916",
+            "cod": false
+          }
+        ]
+      }
+    ]
+  },
+  "flori": {
+    "hours": 7.33,
+    "capacity": 7.2,
+    "items": [
+      {
+        "title": "05. T offwhite M ",
+        "hours": 0.67,
+        "tags": [
+          "leftover",
+          "asana",
+          "buffer"
+        ]
+      },
+      {
+        "title": "01. T negru S",
+        "hours": 0.67,
+        "tags": [
+          "shopify",
+          "buffer"
+        ],
+        "orderName": "#236167",
+        "orderLinks": [
+          {
+            "name": "#236167",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11486292738372",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "02. W 3rd eye XL",
+        "hours": 2.5,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236146",
+        "orderLinks": [
+          {
+            "name": "#236146",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "03. P Drept negru femei MG XL",
+        "hours": 2,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236161",
+        "orderLinks": [
+          {
+            "name": "#236161",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11479631888708",
+            "cod": false
+          }
+        ]
+      },
+      {
+        "title": "04. Double Sleeve Negru MG Vitamin XL",
+        "hours": 1.5,
+        "tags": [
+          "shopify"
+        ],
+        "orderName": "#236161",
+        "orderLinks": [
+          {
+            "name": "#236161",
+            "url": "https://admin.shopify.com/store/simplicatedhh/orders/11479631888708",
             "cod": false
           }
         ]
@@ -344,56 +318,17 @@
       ]
     },
     {
-      "name": "W 3rd eye XL + S",
-      "orderName": "#236146, #236166",
+      "name": "W 3rd eye XL",
+      "orderName": "#236146",
       "orderLinks": [
         {
           "name": "#236146",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11474607538500",
           "cod": false
-        },
-        {
-          "name": "#236166",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11485264773444",
-          "cod": true
         }
       ],
       "category": "Windbreaker",
-      "hours": 5,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "T Split Alb XL",
-      "orderName": "#236138",
-      "orderLinks": [
-        {
-          "name": "#236138",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-          "cod": false
-        }
-      ],
-      "category": "Tricou simplu",
-      "hours": 0.6667,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "H Patch XXL",
-      "orderName": "#236138",
-      "orderLinks": [
-        {
-          "name": "#236138",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11471515320644",
-          "cod": false
-        }
-      ],
-      "category": "Hanorac patchuri",
-      "hours": 3,
+      "hours": 2.5,
       "leftover": false,
       "tags": [
         "shopify"
@@ -416,45 +351,6 @@
       ],
       "category": "Windbreaker",
       "hours": 5,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "T Negru XS + XXL",
-      "orderName": "#236149, #236161",
-      "orderLinks": [
-        {
-          "name": "#236149",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11475747078468",
-          "cod": false
-        },
-        {
-          "name": "#236161",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11479631888708",
-          "cod": false
-        }
-      ],
-      "category": "Tricou fundite negre",
-      "hours": 4,
-      "leftover": false,
-      "tags": [
-        "shopify"
-      ]
-    },
-    {
-      "name": "T Mov S",
-      "orderName": "#236156",
-      "orderLinks": [
-        {
-          "name": "#236156",
-          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11478564831556",
-          "cod": false
-        }
-      ],
-      "category": "Tricou raiat",
-      "hours": 1,
       "leftover": false,
       "tags": [
         "shopify"
@@ -488,6 +384,23 @@
         }
       ],
       "category": "Pantalon drept",
+      "hours": 2,
+      "leftover": false,
+      "tags": [
+        "shopify"
+      ]
+    },
+    {
+      "name": "T Negru XXL",
+      "orderName": "#236161",
+      "orderLinks": [
+        {
+          "name": "#236161",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11479631888708",
+          "cod": false
+        }
+      ],
+      "category": "Tricou fundite negre",
       "hours": 2,
       "leftover": false,
       "tags": [
@@ -534,7 +447,7 @@
       ]
     },
     {
-      "name": "W Retro S",
+      "name": "H Aria S",
       "orderName": "#236167",
       "orderLinks": [
         {
@@ -543,8 +456,8 @@
           "cod": false
         }
       ],
-      "category": "Windbreaker",
-      "hours": 2.5,
+      "category": "Hanorac bumbac",
+      "hours": 1,
       "leftover": false,
       "tags": [
         "shopify"
@@ -573,6 +486,16 @@
       ]
     },
     {
+      "gid": "1219392011397009",
+      "name": "H layers M (carouri rosii)",
+      "orderName": null,
+      "category": "Hanorac bumbac",
+      "tags": [
+        "predicted",
+        "asana"
+      ]
+    },
+    {
       "gid": "1219158558743855",
       "name": "C albastra L ",
       "orderName": null,
@@ -595,6 +518,16 @@
     {
       "gid": "1219541318459146",
       "name": "T porto S",
+      "orderName": null,
+      "category": "Tricou simplu",
+      "tags": [
+        "predicted",
+        "asana"
+      ]
+    },
+    {
+      "gid": "1219066658821320",
+      "name": "T negru L",
       "orderName": null,
       "category": "Tricou simplu",
       "tags": [
