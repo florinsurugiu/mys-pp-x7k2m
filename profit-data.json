@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T08:50:46.303Z",
+  "generatedAt": "2026-12-30T13:57:58.993Z",
   "lookbackDays": 30,
   "currency": "RON",
   "adAccountCurrency": "EUR",
@@ -128,13 +128,13 @@
     },
     {
       "date": "2026-12-11",
-      "revenue": 6983.45,
+      "revenue": 6375.24,
       "cogs": 2758.03,
       "shipping": 333.2,
       "adSpend": 398.17,
-      "grossProfit": 3892.22,
-      "netProfit": 3494.05,
-      "roas": 17.54,
+      "grossProfit": 3284.01,
+      "netProfit": 2885.84,
+      "roas": 16.01,
       "unknownCostUnits": 1
     },
     {
@@ -326,33 +326,33 @@
     },
     {
       "date": "2026-12-29",
-      "revenue": 917.15,
-      "cogs": 438.11,
+      "revenue": 857.15,
+      "cogs": 620.08,
       "shipping": 0,
-      "adSpend": 382.82,
-      "grossProfit": 479.04,
-      "netProfit": 96.22,
-      "roas": 2.4,
+      "adSpend": 382.98,
+      "grossProfit": 237.07,
+      "netProfit": -145.91,
+      "roas": 2.24,
       "unknownCostUnits": 0
     },
     {
       "date": "2026-12-30",
-      "revenue": 0,
-      "cogs": 0,
+      "revenue": 580.1,
+      "cogs": 278.1,
       "shipping": 0,
-      "adSpend": 108.86,
-      "grossProfit": 0,
-      "netProfit": -108.86,
-      "roas": 0,
+      "adSpend": 239.5,
+      "grossProfit": 302,
+      "netProfit": 62.5,
+      "roas": 2.42,
       "unknownCostUnits": 0
     }
   ],
   "campaigns": [
     {
       "name": "RO 26  march",
-      "spend": 12214.47,
+      "spend": 12345.27,
       "purchases": 78,
-      "metaRoas": 2.776363
+      "metaRoas": 2.746947
     }
   ],
   "months": {
@@ -369,12 +369,12 @@
       "materialsInvoiced": 12879.51
     },
     "2026-12": {
-      "revenue": 74182.38,
+      "revenue": 74094.27,
       "ayRevenue": 15672.83,
-      "cogs": 26270.93,
+      "cogs": 26731,
       "shipping": 2165.8,
-      "adSpend": 11748.1,
-      "orders": 137,
+      "adSpend": 11878.89,
+      "orders": 139,
       "unknownCostUnits": 33,
       "firstDay": "2026-12-01",
       "lastDay": "2026-12-30",
