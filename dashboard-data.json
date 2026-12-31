@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:57:44.675Z",
+  "generatedAt": "2026-12-31T06:00:16.453Z",
   "planDate": "2026-12-31",
   "unmatchedProducts": [
     "[#236157] Côte Bleue Short Sleeve Shirt",
@@ -121,12 +121,12 @@
       "hours": 0.6667
     },
     {
-      "productId": "gid://shopify/Product/14798693368132",
-      "title": "Black Oversized Love Sweater",
-      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/black-oversized-love-sweater_01_her-front.jpg?v=1798410491",
-      "category": "Hanorac bumbac",
-      "size": "M",
-      "hours": 1
+      "productId": "gid://shopify/Product/15003405582660",
+      "title": "Oversized White T-shirt Need Money for Porsche",
+      "image": "https://cdn.shopify.com/s/files/1/0615/2536/0877/files/oversized-white-t-shirt-need-money-for-porsche-963850_875afb5f-3ff0-489d-a9d8-48f8532bdbb0.jpg?v=1798410577",
+      "category": "Tricou simplu",
+      "size": "S",
+      "hours": 0.6667
     }
   ],
   "felicia": {
@@ -447,17 +447,22 @@
       ]
     },
     {
-      "name": "H Aria S",
-      "orderName": "#236167",
+      "name": "H Aria S + M",
+      "orderName": "#236167, #236173",
       "orderLinks": [
         {
           "name": "#236167",
           "url": "https://admin.shopify.com/store/simplicatedhh/orders/11486292738372",
           "cod": false
+        },
+        {
+          "name": "#236173",
+          "url": "https://admin.shopify.com/store/simplicatedhh/orders/11489839087940",
+          "cod": false
         }
       ],
       "category": "Hanorac bumbac",
-      "hours": 1,
+      "hours": 2,
       "leftover": false,
       "tags": [
         "shopify"
